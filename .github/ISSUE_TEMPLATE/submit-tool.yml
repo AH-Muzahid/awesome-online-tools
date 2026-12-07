@@ -1,0 +1,55 @@
+name: Submit a tool
+description: Suggest a tool for the free list (alternative to a pull request)
+title: "Submit: [Tool Name]"
+labels: ["submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Tool URL (direct link, no affiliate/shortened links)
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Network Tools
+        - TikTok Tools
+        - Image Tools
+        - SEO Tools
+        - Finance Tools
+        - Developer Tools
+        - Hindi Tools
+        - Exam Tools
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing
+      options:
+        - Free
+        - Freemium
+        - Paid
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description (12-25 factual words)
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: The tool is live and working, and I am its owner/team or have their permission
+          required: true
