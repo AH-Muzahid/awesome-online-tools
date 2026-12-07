@@ -245,7 +245,7 @@
     "description": "The most widely used API platform for building, testing, debugging and documenting APIs collaboratively.",
     "category": "Developer Tools",
     "pricing": "Freemium",
-    "featured": true
+    "featured": false
   },
   {
     "name": "Replit",
@@ -253,7 +253,7 @@
     "description": "Browser-based coding platform to write, run and deploy code in dozens of languages with AI assistance.",
     "category": "Developer Tools",
     "pricing": "Freemium",
-    "featured": true
+    "featured": false
   },
   {
     "name": "CodePen",
@@ -269,7 +269,7 @@
     "description": "Online playground for testing and sharing HTML, CSS and JavaScript snippets with live preview.",
     "category": "Developer Tools",
     "pricing": "Free",
-    "featured": true
+    "featured": false
   },
   {
     "name": "Regex101",
@@ -773,7 +773,7 @@
     "description": "AI-powered online video creator that turns ideas and scripts into publish-ready videos with stock media.",
     "category": "Video Tools",
     "pricing": "Freemium",
-    "featured": true
+    "featured": false
   },
   {
     "name": "Loom",
@@ -781,7 +781,7 @@
     "description": "Video messaging platform to record your screen and camera and share instant async videos with teammates.",
     "category": "Video Tools",
     "pricing": "Freemium",
-    "featured": true
+    "featured": false
   },
   {
     "name": "PDF2Go",
@@ -797,7 +797,7 @@
     "description": "Free online PDF platform with 47 tools to convert, merge, split, compress, edit and unlock PDFs.",
     "category": "PDF Tools",
     "pricing": "Freemium",
-    "featured": true
+    "featured": false
   },
   {
     "name": "PDFescape",
@@ -813,7 +813,7 @@
     "description": "Free online file converter supporting hundreds of formats for documents, images, audio, video and archives.",
     "category": "File Converters",
     "pricing": "Free",
-    "featured": true
+    "featured": false
   },
   {
     "name": "Aconvert",
@@ -829,7 +829,7 @@
     "description": "Wondershare's online media platform with video converter, compressor, editor and AI tools in the browser.",
     "category": "File Converters",
     "pricing": "Freemium",
-    "featured": true
+    "featured": false
   },
   {
     "name": "Moz",
@@ -861,7 +861,7 @@
     "description": "Generate hundreds of keyword ideas from Google, YouTube, Bing and Amazon autocomplete for SEO and content research.",
     "category": "SEO & Website Tools",
     "pricing": "Freemium",
-    "featured": true
+    "featured": false
   },
   {
     "name": "AnswerThePublic",
@@ -869,7 +869,7 @@
     "description": "Visualize real questions people ask on Google about any topic for content ideas and SEO research.",
     "category": "SEO & Website Tools",
     "pricing": "Freemium",
-    "featured": true
+    "featured": false
   },
   {
     "name": "Small SEO Tools",
@@ -877,7 +877,7 @@
     "description": "Hugely popular free SEO toolbox with plagiarism checker, word counter, grammar checker and dozens more utilities.",
     "category": "SEO & Website Tools",
     "pricing": "Free",
-    "featured": true
+    "featured": false
   },
   {
     "name": "Thesaurus.com",
@@ -893,7 +893,7 @@
     "description": "Leading online dictionary for word meanings, pronunciation, translations, word games and daily vocabulary learning.",
     "category": "Writing Tools",
     "pricing": "Free",
-    "featured": true
+    "featured": false
   },
   {
     "name": "Who.is",
@@ -917,7 +917,7 @@
     "description": "IP address data platform to look up geolocation, ISP, ASN and company details for any IP address.",
     "category": "Network Tools",
     "pricing": "Freemium",
-    "featured": true
+    "featured": false
   },
   {
     "name": "TestMy.net",
@@ -933,7 +933,7 @@
     "description": "AI math solver that solves algebra, calculus and geometry problems with clear step-by-step explanations.",
     "category": "Calculator Tools",
     "pricing": "Freemium",
-    "featured": true
+    "featured": false
   },
   {
     "name": "Mathway",
@@ -941,7 +941,7 @@
     "description": "Popular math problem solver giving instant answers and steps for algebra, calculus, trigonometry and statistics problems.",
     "category": "Calculator Tools",
     "pricing": "Freemium",
-    "featured": true
+    "featured": false
   },
   {
     "name": "timeanddate.com",
@@ -949,7 +949,7 @@
     "description": "World clock, time zone converter, calendars, weather and date calculators used by millions every day.",
     "category": "Calculator Tools",
     "pricing": "Free",
-    "featured": true
+    "featured": false
   },
   {
     "name": "CalculatorSoup",
@@ -957,7 +957,7 @@
     "description": "Large collection of free online calculators for math, finance, conversions, geometry, loans and everyday calculations.",
     "category": "Calculator Tools",
     "pricing": "Free",
-    "featured": true
+    "featured": false
   },
   {
     "name": "Reverso",
@@ -965,7 +965,7 @@
     "description": "Translation and dictionary platform with contextual examples, conjugation, grammar and spelling tools for many languages.",
     "category": "Language Tools",
     "pricing": "Freemium",
-    "featured": true
+    "featured": false
   },
   {
     "name": "Linguee",
@@ -973,7 +973,7 @@
     "description": "Bilingual dictionary and translation search engine showing real-world sentence examples from translated texts online.",
     "category": "Language Tools",
     "pricing": "Free",
-    "featured": true
+    "featured": false
   },
   {
     "name": "Cambridge Dictionary",
@@ -989,7 +989,7 @@
     "description": "Super popular color palette generator to create, explore and save perfect color schemes for design projects.",
     "category": "Design Tools",
     "pricing": "Freemium",
-    "featured": true
+    "featured": false
   },
   {
     "name": "Hugging Face",
