@@ -26,6 +26,7 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [MXToolbox](https://mxtoolbox.com/) ⭐ — Network diagnostic platform for DNS, MX, blacklist, SMTP and domain health checks used by IT professionals. _Freemium_
 - [IPinfo](https://ipinfo.io/) ⭐ — IP address data platform to look up geolocation, ISP, ASN and company details for any IP address. _Freemium_
 - [TestMy.net](https://testmy.net/) ⭐ — Independent internet speed test measuring real download and upload performance without ISP-influenced results bias. _Free_
+- [Pingdom Tools](https://tools.pingdom.com/) — Website speed test tool that analyzes page load performance from multiple locations with detailed waterfall results. _Freemium_
 
 ### TikTok Tools
 
@@ -51,6 +52,8 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [Imgur](https://imgur.com/) ⭐ — Massively popular image hosting and sharing community for memes, GIFs, screenshots and viral visual content. _Free_
 - [Adobe Express](https://www.adobe.com/express/) ⭐ — Adobe's free design app for social posts, videos, flyers and logos with templates and AI features. _Freemium_
 - [ImageCompressor.com](https://imagecompressor.com/) ⭐ — Free online image compressor (OptimZilla) to shrink JPEG, PNG and GIF files with quality control preview. _Free_
+- [Pixelcut](https://www.pixelcut.ai/) — AI photo editor for product photography with background remover, upscaler and design templates for sellers. _Freemium_
+- [Let's Enhance](https://letsenhance.io/) — AI image upscaler and enhancer that increases photo resolution and quality without losing details. _Freemium_
 
 ### Finance Tools
 
@@ -75,6 +78,10 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [CodeBeautify](https://codebeautify.org/) ⭐ — Collection of online code beautifiers, formatters, validators and converters for JSON, XML, HTML, SQL and more. _Free_
 - [Base64 Encode](https://www.base64encode.org/) ⭐ — Simple widely used tool to encode and decode Base64 strings and files quickly in the browser. _Free_
 - [UUID Generator](https://www.uuidgenerator.net/) ⭐ — Generate random UUIDs and GUIDs online in bulk with version options for developers and testing. _Free_
+- [StackBlitz](https://stackblitz.com/) — Instant full-stack web development environment in the browser to build and deploy apps without local setup. _Freemium_
+- [CodeSandbox](https://codesandbox.io/) — Online development environment to build, share and collaborate on web applications directly from your browser. _Freemium_
+- [Can I Use](https://caniuse.com/) — Check browser support tables for HTML, CSS and JavaScript features across desktop and mobile browsers. _Free_
+- [Swagger](https://swagger.io/) — Standard tools to design, document and test APIs using the OpenAPI specification, used by development teams worldwide. _Freemium_
 
 ### PDF Tools
 
@@ -87,6 +94,7 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [PDF2Go](https://www.pdf2go.com/) ⭐ — Online PDF editor and converter to edit, compress, merge, split, convert and protect PDF files free. _Freemium_
 - [PDF Candy](https://pdfcandy.com/) ⭐ — Free online PDF platform with 47 tools to convert, merge, split, compress, edit and unlock PDFs. _Freemium_
 - [PDFescape](https://www.pdfescape.com/) ⭐ — Free online PDF editor to fill forms, annotate, edit text and create fillable PDF documents easily. _Freemium_
+- [Hipdf](https://www.hipdf.com/) — All-in-one online PDF tool to convert, merge, split, compress, edit and sign PDF files free. _Freemium_
 
 ### File Converters
 
@@ -98,12 +106,17 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [AnyConv](https://anyconv.com/) ⭐ — Free online file converter supporting hundreds of formats for documents, images, audio, video and archives. _Free_
 - [Aconvert](https://www.aconvert.com/) ⭐ — Long-running free online converter for PDF, documents, images, video, audio, ebooks and archive files. _Free_
 - [Media.io](https://www.media.io/) ⭐ — Wondershare's online media platform with video converter, compressor, editor and AI tools in the browser. _Freemium_
+- [OnlineConvertFree](https://onlineconvertfree.com/) — Free online converter for documents, images, audio, video and ebooks without installing any software. _Free_
+- [Aspose Apps](https://products.aspose.app/) — Large suite of free online apps to convert, view, edit and process documents, images and other files. _Free_
 
 ### Design Tools
 
 - [Canva](https://www.canva.com/) ⭐ — Hugely popular online design platform for social media posts, presentations, logos, posters and videos with templates. _Freemium_
 - [Figma](https://www.figma.com/) ⭐ — Industry-leading collaborative design platform for UI design, prototyping and design systems used by teams worldwide. _Freemium_
 - [Coolors](https://coolors.co/) ⭐ — Super popular color palette generator to create, explore and save perfect color schemes for design projects. _Freemium_
+- [Excalidraw](https://excalidraw.com/) — Virtual whiteboard for sketching hand-drawn style diagrams, wireframes and flowcharts with real-time collaboration. _Free_
+- [Font Awesome](https://fontawesome.com/) — The most popular icon library and toolkit used by millions of designers and developers on websites. _Freemium_
+- [VistaCreate](https://create.vista.com/) — Online graphic design platform with templates for social media, marketing materials, logos and video content. _Freemium_
 
 ### Language Tools
 
@@ -127,6 +140,8 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [Mathway](https://www.mathway.com/) ⭐ — Popular math problem solver giving instant answers and steps for algebra, calculus, trigonometry and statistics problems. _Freemium_
 - [timeanddate.com](https://www.timeanddate.com/) ⭐ — World clock, time zone converter, calendars, weather and date calculators used by millions every day. _Free_
 - [CalculatorSoup](https://www.calculatorsoup.com/) ⭐ — Large collection of free online calculators for math, finance, conversions, geometry, loans and everyday calculations. _Free_
+- [Inch Calculator](https://www.inchcalculator.com/) — Free calculators and converters for construction, measurement, fractions, geometry and everyday math problems. _Free_
+- [Metric Conversions](https://www.metric-conversions.org/) — Convert between metric and imperial units for length, weight, temperature, volume, area and many more measurements. _Free_
 
 ### AI Tools
 
@@ -144,6 +159,10 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [Suno](https://suno.com/) ⭐ — AI music generator that creates full songs with vocals and lyrics from a simple text prompt. _Freemium_
 - [ElevenLabs](https://elevenlabs.io/) ⭐ — AI voice platform for realistic text-to-speech, voice cloning and dubbing used by creators and publishers worldwide. _Freemium_
 - [NotebookLM](https://notebooklm.google.com/) ⭐ — Google's AI research assistant that answers questions from your uploaded documents, notes and sources with citations. _Freemium_
+- [Hugging Face](https://huggingface.co/) — The leading platform to discover, share and run open-source AI models, datasets and machine learning demos. _Freemium_
+- [Character AI](https://character.ai/) — Chat with AI characters for stories, learning, brainstorming and entertainment, used by hundreds of millions of visitors. _Freemium_
+- [Gamma](https://gamma.app/) — AI tool to create presentations, documents and websites in minutes from a simple text prompt. _Freemium_
+- [Ideogram](https://ideogram.ai/) — AI image generator especially strong at rendering accurate text inside posters, logos and social media graphics. _Freemium_
 
 ### Video Tools
 
@@ -154,6 +173,9 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [FlexClip](https://www.flexclip.com/) ⭐ — Online video maker with templates, stock footage, text animations and AI tools for marketing and social videos. _Freemium_
 - [InVideo](https://invideo.io/) ⭐ — AI-powered online video creator that turns ideas and scripts into publish-ready videos with stock media. _Freemium_
 - [Loom](https://www.loom.com/) ⭐ — Video messaging platform to record your screen and camera and share instant async videos with teammates. _Freemium_
+- [Descript](https://www.descript.com/) — Audio and video editor that works like a document, with transcription, screen recording and AI voice tools. _Freemium_
+- [Riverside](https://riverside.fm/) — Online studio to record high-quality podcasts and video interviews remotely with separate local tracks. _Freemium_
+- [Animoto](https://animoto.com/) — Drag-and-drop online video maker to create marketing and social videos from photos, clips and templates. _Freemium_
 
 ### SEO & Website Tools
 
@@ -169,6 +191,8 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [Keyword Tool](https://keywordtool.io/) ⭐ — Generate hundreds of keyword ideas from Google, YouTube, Bing and Amazon autocomplete for SEO and content research. _Freemium_
 - [AnswerThePublic](https://answerthepublic.com/) ⭐ — Visualize real questions people ask on Google about any topic for content ideas and SEO research. _Freemium_
 - [Small SEO Tools](https://smallseotools.com/) ⭐ — Hugely popular free SEO toolbox with plagiarism checker, word counter, grammar checker and dozens more utilities. _Free_
+- [SEOptimer](https://www.seoptimer.com/) — Free website SEO audit tool that checks on-page SEO, performance, usability and social signals with recommendations. _Freemium_
+- [Sitechecker](https://sitechecker.pro/) — Website SEO checker and monitoring platform with site audits, rank tracking and backlink analysis tools. _Freemium_
 
 ### Writing Tools
 
@@ -178,6 +202,8 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [Hemingway Editor](https://hemingwayapp.com/) ⭐ — Writing editor that highlights complex sentences and passive voice to make your writing bold and clear. _Freemium_
 - [Thesaurus.com](https://www.thesaurus.com/) ⭐ — The world's largest online thesaurus for synonyms, antonyms and word definitions to improve your writing. _Free_
 - [Dictionary.com](https://www.dictionary.com/) ⭐ — Leading online dictionary for word meanings, pronunciation, translations, word games and daily vocabulary learning. _Free_
+- [Wordtune](https://www.wordtune.com/) — AI writing companion that rewrites, rephrases and improves your sentences while keeping your original meaning. _Freemium_
+- [TextFixer](https://www.textfixer.com/) — Collection of free online text tools including word counter, text generators, HTML tools and converters. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned

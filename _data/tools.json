@@ -990,5 +990,213 @@
     "category": "Design Tools",
     "pricing": "Freemium",
     "featured": true
+  },
+  {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/",
+    "description": "The leading platform to discover, share and run open-source AI models, datasets and machine learning demos.",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Character AI",
+    "url": "https://character.ai/",
+    "description": "Chat with AI characters for stories, learning, brainstorming and entertainment, used by hundreds of millions of visitors.",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Gamma",
+    "url": "https://gamma.app/",
+    "description": "AI tool to create presentations, documents and websites in minutes from a simple text prompt.",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Ideogram",
+    "url": "https://ideogram.ai/",
+    "description": "AI image generator especially strong at rendering accurate text inside posters, logos and social media graphics.",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "StackBlitz",
+    "url": "https://stackblitz.com/",
+    "description": "Instant full-stack web development environment in the browser to build and deploy apps without local setup.",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "CodeSandbox",
+    "url": "https://codesandbox.io/",
+    "description": "Online development environment to build, share and collaborate on web applications directly from your browser.",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Can I Use",
+    "url": "https://caniuse.com/",
+    "description": "Check browser support tables for HTML, CSS and JavaScript features across desktop and mobile browsers.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Swagger",
+    "url": "https://swagger.io/",
+    "description": "Standard tools to design, document and test APIs using the OpenAPI specification, used by development teams worldwide.",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Excalidraw",
+    "url": "https://excalidraw.com/",
+    "description": "Virtual whiteboard for sketching hand-drawn style diagrams, wireframes and flowcharts with real-time collaboration.",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Font Awesome",
+    "url": "https://fontawesome.com/",
+    "description": "The most popular icon library and toolkit used by millions of designers and developers on websites.",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "VistaCreate",
+    "url": "https://create.vista.com/",
+    "description": "Online graphic design platform with templates for social media, marketing materials, logos and video content.",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Pixelcut",
+    "url": "https://www.pixelcut.ai/",
+    "description": "AI photo editor for product photography with background remover, upscaler and design templates for sellers.",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Let's Enhance",
+    "url": "https://letsenhance.io/",
+    "description": "AI image upscaler and enhancer that increases photo resolution and quality without losing details.",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Descript",
+    "url": "https://www.descript.com/",
+    "description": "Audio and video editor that works like a document, with transcription, screen recording and AI voice tools.",
+    "category": "Video Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Riverside",
+    "url": "https://riverside.fm/",
+    "description": "Online studio to record high-quality podcasts and video interviews remotely with separate local tracks.",
+    "category": "Video Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Animoto",
+    "url": "https://animoto.com/",
+    "description": "Drag-and-drop online video maker to create marketing and social videos from photos, clips and templates.",
+    "category": "Video Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Hipdf",
+    "url": "https://www.hipdf.com/",
+    "description": "All-in-one online PDF tool to convert, merge, split, compress, edit and sign PDF files free.",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "OnlineConvertFree",
+    "url": "https://onlineconvertfree.com/",
+    "description": "Free online converter for documents, images, audio, video and ebooks without installing any software.",
+    "category": "File Converters",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Aspose Apps",
+    "url": "https://products.aspose.app/",
+    "description": "Large suite of free online apps to convert, view, edit and process documents, images and other files.",
+    "category": "File Converters",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "SEOptimer",
+    "url": "https://www.seoptimer.com/",
+    "description": "Free website SEO audit tool that checks on-page SEO, performance, usability and social signals with recommendations.",
+    "category": "SEO & Website Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Sitechecker",
+    "url": "https://sitechecker.pro/",
+    "description": "Website SEO checker and monitoring platform with site audits, rank tracking and backlink analysis tools.",
+    "category": "SEO & Website Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Wordtune",
+    "url": "https://www.wordtune.com/",
+    "description": "AI writing companion that rewrites, rephrases and improves your sentences while keeping your original meaning.",
+    "category": "Writing Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "TextFixer",
+    "url": "https://www.textfixer.com/",
+    "description": "Collection of free online text tools including word counter, text generators, HTML tools and converters.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Pingdom Tools",
+    "url": "https://tools.pingdom.com/",
+    "description": "Website speed test tool that analyzes page load performance from multiple locations with detailed waterfall results.",
+    "category": "Network Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Inch Calculator",
+    "url": "https://www.inchcalculator.com/",
+    "description": "Free calculators and converters for construction, measurement, fractions, geometry and everyday math problems.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Metric Conversions",
+    "url": "https://www.metric-conversions.org/",
+    "description": "Convert between metric and imperial units for length, weight, temperature, volume, area and many more measurements.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
