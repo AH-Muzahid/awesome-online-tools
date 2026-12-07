@@ -22,6 +22,10 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [WhatIsMyIP.com](https://www.whatismyip.com/) ⭐ — Long-running site to check your public IP address, location, ISP and run network diagnostic tools. _Free_
 - [Downdetector](https://downdetector.com/) ⭐ — Real-time outage tracker showing whether popular websites, apps and services are down for other users. _Free_
 - [DNS Checker](https://dnschecker.org/) ⭐ — Check DNS propagation worldwide and look up DNS records, IP addresses and server information instantly. _Free_
+- [Who.is](https://who.is/) ⭐ — Check domain WHOIS records, availability, DNS information and website ownership details for any domain name. _Free_
+- [MXToolbox](https://mxtoolbox.com/) ⭐ — Network diagnostic platform for DNS, MX, blacklist, SMTP and domain health checks used by IT professionals. _Freemium_
+- [IPinfo](https://ipinfo.io/) ⭐ — IP address data platform to look up geolocation, ISP, ASN and company details for any IP address. _Freemium_
+- [TestMy.net](https://testmy.net/) ⭐ — Independent internet speed test measuring real download and upload performance without ISP-influenced results bias. _Free_
 
 ### TikTok Tools
 
@@ -43,6 +47,10 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [Picsart](https://picsart.com/) ⭐ — Popular online photo and video editor with filters, stickers, AI tools and design templates for creators. _Freemium_
 - [Fotor](https://www.fotor.com/) ⭐ — Online photo editor and design maker for collages, posters, social posts and AI image enhancement. _Freemium_
 - [BeFunky](https://www.befunky.com/) ⭐ — Easy online photo editor, collage maker and graphic designer with effects, touch-up and artsy filters. _Freemium_
+- [PhotoRoom](https://www.photoroom.com/) ⭐ — AI photo editor for product photos and portraits with background removal, templates and batch editing tools. _Freemium_
+- [Imgur](https://imgur.com/) ⭐ — Massively popular image hosting and sharing community for memes, GIFs, screenshots and viral visual content. _Free_
+- [Adobe Express](https://www.adobe.com/express/) ⭐ — Adobe's free design app for social posts, videos, flyers and logos with templates and AI features. _Freemium_
+- [ImageCompressor.com](https://imagecompressor.com/) ⭐ — Free online image compressor (OptimZilla) to shrink JPEG, PNG and GIF files with quality control preview. _Free_
 
 ### Finance Tools
 
@@ -59,6 +67,14 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [Regex101](https://regex101.com/) ⭐ — Popular online regular expression tester and debugger with explanations, reference and community patterns library. _Free_
 - [Diffchecker](https://www.diffchecker.com/) ⭐ — Compare two texts, files or code versions online and instantly highlight every difference between them. _Freemium_
 - [JSONFormatter.org](https://jsonformatter.org/) ⭐ — Widely used online JSON formatter, validator and beautifier with tree view, minify and error highlighting. _Free_
+- [GitLab](https://gitlab.com/) ⭐ — Complete DevOps platform for hosting code, CI/CD pipelines, issue tracking and collaborative software development. _Freemium_
+- [Vercel](https://vercel.com/) ⭐ — Cloud platform to deploy and host websites and web apps with instant global delivery for frontend developers. _Freemium_
+- [Netlify](https://www.netlify.com/) ⭐ — Popular platform to build, deploy and host modern websites and web apps with serverless functions support. _Freemium_
+- [W3Schools](https://www.w3schools.com/) ⭐ — The world's largest web developer learning site with tutorials, references and a try-it-yourself code editor. _Freemium_
+- [Programiz](https://www.programiz.com/) ⭐ — Learn programming with tutorials and online compilers for Python, C, Java, JavaScript and many other languages. _Freemium_
+- [CodeBeautify](https://codebeautify.org/) ⭐ — Collection of online code beautifiers, formatters, validators and converters for JSON, XML, HTML, SQL and more. _Free_
+- [Base64 Encode](https://www.base64encode.org/) ⭐ — Simple widely used tool to encode and decode Base64 strings and files quickly in the browser. _Free_
+- [UUID Generator](https://www.uuidgenerator.net/) ⭐ — Generate random UUIDs and GUIDs online in bulk with version options for developers and testing. _Free_
 
 ### PDF Tools
 
@@ -68,6 +84,9 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [Sejda PDF](https://www.sejda.com/) ⭐ — Online PDF editor and toolset to edit, convert, merge, split, compress and sign documents easily. _Freemium_
 - [PDF24 Tools](https://tools.pdf24.org/) ⭐ — Completely free online PDF toolbox to merge, compress, convert, edit and protect PDF files without limits. _Free_
 - [Soda PDF](https://www.sodapdf.com/) ⭐ — Online PDF platform to convert, edit, merge, compress, split and e-sign PDF documents from anywhere. _Freemium_
+- [PDF2Go](https://www.pdf2go.com/) ⭐ — Online PDF editor and converter to edit, compress, merge, split, convert and protect PDF files free. _Freemium_
+- [PDF Candy](https://pdfcandy.com/) ⭐ — Free online PDF platform with 47 tools to convert, merge, split, compress, edit and unlock PDFs. _Freemium_
+- [PDFescape](https://www.pdfescape.com/) ⭐ — Free online PDF editor to fill forms, annotate, edit text and create fillable PDF documents easily. _Freemium_
 
 ### File Converters
 
@@ -76,17 +95,24 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [FreeConvert](https://www.freeconvert.com/) ⭐ — Online file converter for video, audio, images, documents and ebooks used by tens of millions monthly. _Freemium_
 - [Zamzar](https://www.zamzar.com/) ⭐ — Long-running online conversion service supporting over 1,200 file formats for documents, images, audio and video. _Freemium_
 - [Online-Convert](https://www.online-convert.com/) ⭐ — Free online converter for media files, documents, ebooks and archives with detailed output settings control. _Freemium_
+- [AnyConv](https://anyconv.com/) ⭐ — Free online file converter supporting hundreds of formats for documents, images, audio, video and archives. _Free_
+- [Aconvert](https://www.aconvert.com/) ⭐ — Long-running free online converter for PDF, documents, images, video, audio, ebooks and archive files. _Free_
+- [Media.io](https://www.media.io/) ⭐ — Wondershare's online media platform with video converter, compressor, editor and AI tools in the browser. _Freemium_
 
 ### Design Tools
 
 - [Canva](https://www.canva.com/) ⭐ — Hugely popular online design platform for social media posts, presentations, logos, posters and videos with templates. _Freemium_
 - [Figma](https://www.figma.com/) ⭐ — Industry-leading collaborative design platform for UI design, prototyping and design systems used by teams worldwide. _Freemium_
+- [Coolors](https://coolors.co/) ⭐ — Super popular color palette generator to create, explore and save perfect color schemes for design projects. _Freemium_
 
 ### Language Tools
 
 - [DeepL Translator](https://www.deepl.com/) ⭐ — AI-powered translator known for natural, accurate translations across more than 30 languages for text and documents. _Freemium_
 - [Google Translate](https://translate.google.com/) ⭐ — Google's free translation service for text, documents, websites, images and speech across over 100 languages. _Free_
 - [Duolingo](https://www.duolingo.com/) ⭐ — The world's most popular language learning platform with free gamified lessons for dozens of languages. _Freemium_
+- [Reverso](https://www.reverso.net/) ⭐ — Translation and dictionary platform with contextual examples, conjugation, grammar and spelling tools for many languages. _Freemium_
+- [Linguee](https://www.linguee.com/) ⭐ — Bilingual dictionary and translation search engine showing real-world sentence examples from translated texts online. _Free_
+- [Cambridge Dictionary](https://dictionary.cambridge.org/) ⭐ — Cambridge University's free online dictionary with definitions, pronunciations, translations and grammar guidance for English learners. _Free_
 
 ### Calculator Tools
 
@@ -97,6 +123,10 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [WolframAlpha](https://www.wolframalpha.com/) ⭐ — Computational knowledge engine that answers math, science, finance and factual questions with step-by-step solutions. _Freemium_
 - [Desmos](https://www.desmos.com/) ⭐ — Beautiful free graphing calculator used by millions of students and teachers to plot functions and explore math. _Free_
 - [ConvertWorld](https://www.convertworld.com/) ⭐ — Popular unit converter for currency, length, weight, volume, area and many specialized measurement categories. _Free_
+- [Symbolab](https://www.symbolab.com/) ⭐ — AI math solver that solves algebra, calculus and geometry problems with clear step-by-step explanations. _Freemium_
+- [Mathway](https://www.mathway.com/) ⭐ — Popular math problem solver giving instant answers and steps for algebra, calculus, trigonometry and statistics problems. _Freemium_
+- [timeanddate.com](https://www.timeanddate.com/) ⭐ — World clock, time zone converter, calendars, weather and date calculators used by millions every day. _Free_
+- [CalculatorSoup](https://www.calculatorsoup.com/) ⭐ — Large collection of free online calculators for math, finance, conversions, geometry, loans and everyday calculations. _Free_
 
 ### AI Tools
 
@@ -106,12 +136,24 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [Perplexity AI](https://www.perplexity.ai/) ⭐ — AI answer engine that searches the web live and answers questions with cited sources and links. _Freemium_
 - [Midjourney](https://www.midjourney.com/) ⭐ — Leading AI image generator that turns text prompts into high-quality illustrations, photos and artwork. _Paid_
 - [Leonardo AI](https://leonardo.ai/) ⭐ — AI platform for generating images, game assets, illustrations and videos from text prompts with fine control. _Freemium_
+- [Grok](https://grok.com/) ⭐ — xAI's AI assistant with real-time knowledge from X, known for direct answers, reasoning and image generation. _Freemium_
+- [DeepSeek](https://chat.deepseek.com/) ⭐ — Chinese AI chatbot known for strong reasoning and coding abilities, offering free access to powerful language models. _Free_
+- [Microsoft Copilot](https://copilot.microsoft.com/) ⭐ — Microsoft's AI assistant for answers, writing, summaries and image creation, built into Windows, Edge and Office. _Freemium_
+- [Poe](https://poe.com/) ⭐ — Platform to chat with many AI models and bots including GPT, Claude and Gemini in one place. _Freemium_
+- [Runway](https://runwayml.com/) ⭐ — Leading AI video platform to generate and edit videos from text and images with professional creative tools. _Freemium_
+- [Suno](https://suno.com/) ⭐ — AI music generator that creates full songs with vocals and lyrics from a simple text prompt. _Freemium_
+- [ElevenLabs](https://elevenlabs.io/) ⭐ — AI voice platform for realistic text-to-speech, voice cloning and dubbing used by creators and publishers worldwide. _Freemium_
+- [NotebookLM](https://notebooklm.google.com/) ⭐ — Google's AI research assistant that answers questions from your uploaded documents, notes and sources with citations. _Freemium_
 
 ### Video Tools
 
 - [VEED](https://www.veed.io/) ⭐ — Online video editor with subtitles, transcription, screen recording and AI tools for creators and teams. _Freemium_
 - [Kapwing](https://www.kapwing.com/) ⭐ — Collaborative online video editor for memes, subtitles, resizing and social media content creation. _Freemium_
 - [Streamable](https://streamable.com/) ⭐ — Simple free platform to upload, trim, edit and share short video clips online in seconds. _Freemium_
+- [Clipchamp](https://clipchamp.com/) ⭐ — Microsoft's online video editor with templates, stock media, screen recording and easy social media exports. _Freemium_
+- [FlexClip](https://www.flexclip.com/) ⭐ — Online video maker with templates, stock footage, text animations and AI tools for marketing and social videos. _Freemium_
+- [InVideo](https://invideo.io/) ⭐ — AI-powered online video creator that turns ideas and scripts into publish-ready videos with stock media. _Freemium_
+- [Loom](https://www.loom.com/) ⭐ — Video messaging platform to record your screen and camera and share instant async videos with teammates. _Freemium_
 
 ### SEO & Website Tools
 
@@ -121,6 +163,12 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [GTmetrix](https://gtmetrix.com/) ⭐ — Analyze website loading speed with performance scores, waterfall charts and detailed optimization recommendations. _Freemium_
 - [PageSpeed Insights](https://pagespeed.web.dev/) ⭐ — Google's free tool measuring page performance and Core Web Vitals with specific suggestions to fix issues. _Free_
 - [Ubersuggest](https://neilpatel.com/ubersuggest/) ⭐ — SEO tool by Neil Patel for keyword ideas, content suggestions, site audits and competitor traffic analysis. _Freemium_
+- [Moz](https://moz.com/) ⭐ — Veteran SEO software and learning hub with keyword research, link analysis, rank tracking and domain authority. _Freemium_
+- [BuiltWith](https://builtwith.com/) ⭐ — Look up the technology stack behind any website including CMS, analytics, hosting and marketing tools. _Freemium_
+- [Wappalyzer](https://www.wappalyzer.com/) ⭐ — Technology profiler that reveals what websites are built with including CMS, frameworks, analytics and ecommerce platforms. _Freemium_
+- [Keyword Tool](https://keywordtool.io/) ⭐ — Generate hundreds of keyword ideas from Google, YouTube, Bing and Amazon autocomplete for SEO and content research. _Freemium_
+- [AnswerThePublic](https://answerthepublic.com/) ⭐ — Visualize real questions people ask on Google about any topic for content ideas and SEO research. _Freemium_
+- [Small SEO Tools](https://smallseotools.com/) ⭐ — Hugely popular free SEO toolbox with plagiarism checker, word counter, grammar checker and dozens more utilities. _Free_
 
 ### Writing Tools
 
@@ -128,6 +176,8 @@ A curated list of genuinely useful free online tools — calculators, converters
 - [QuillBot](https://quillbot.com/) ⭐ — AI paraphrasing and writing platform with grammar checker, summarizer, plagiarism checker and citation generator tools. _Freemium_
 - [WordCounter](https://wordcounter.net/) ⭐ — Simple popular tool to count words, characters and sentences and analyze readability of any text instantly. _Free_
 - [Hemingway Editor](https://hemingwayapp.com/) ⭐ — Writing editor that highlights complex sentences and passive voice to make your writing bold and clear. _Freemium_
+- [Thesaurus.com](https://www.thesaurus.com/) ⭐ — The world's largest online thesaurus for synonyms, antonyms and word definitions to improve your writing. _Free_
+- [Dictionary.com](https://www.dictionary.com/) ⭐ — Leading online dictionary for word meanings, pronunciation, translations, word games and daily vocabulary learning. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned
