@@ -5,3 +5,7 @@ url: "https://utilzyhubtools.github.io"
 markdown: kramdown
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap
+# Paste your Google Search Console verification code here (the content value
+# of the HTML tag GSC gives you), then the site will verify automatically.
+google_site_verification: ""
