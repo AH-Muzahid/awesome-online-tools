@@ -6,6 +6,9 @@
 <title>{{ page.title }} | {{ site.title }}</title>
 <meta name="description" content="{{ site.description }}">
 {% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
+<script>
+  try { var t = localStorage.getItem('aot-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
 <style>
   :root{
     --bg:#f6f7fb; --surface:#ffffff; --surface2:#eef1f8; --text:#131722; --muted:#5b6474;
@@ -13,8 +16,11 @@
     --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px -12px rgba(16,24,40,.12);
     --radius:16px;
   }
+  :root[data-theme="dark"]{ --bg:#0b0e14; --surface:#141926; --surface2:#1b2233; --text:#eef1f8; --muted:#9aa5b8;
+      --border:#232c42; --gold:#fbbf24; --goldbg:#2a2107;
+      --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -12px rgba(0,0,0,.5); }
   @media (prefers-color-scheme: dark){
-    :root{ --bg:#0b0e14; --surface:#141926; --surface2:#1b2233; --text:#eef1f8; --muted:#9aa5b8;
+    :root:not([data-theme="light"]){ --bg:#0b0e14; --surface:#141926; --surface2:#1b2233; --text:#eef1f8; --muted:#9aa5b8;
       --border:#232c42; --gold:#fbbf24; --goldbg:#2a2107;
       --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -12px rgba(0,0,0,.5); }
   }
@@ -49,12 +55,13 @@
   .cat{margin:30px 0 6px;scroll-margin-top:130px}
   .cat h2{font-size:22px;margin:0 0 4px;letter-spacing:-.01em}
   .cat .count{color:var(--muted);font-size:13.5px;font-weight:600}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:14px;margin-top:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(258px,100%),1fr));gap:14px;margin-top:14px}
   .tool{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:7px;transition:transform .15s ease,border-color .15s ease}
   .tool:hover{transform:translateY(-3px);border-color:var(--accent)}
   .tool.featured{border-color:var(--gold);background:linear-gradient(180deg,var(--goldbg),var(--surface) 55%)}
   .tool-head{display:flex;align-items:center;gap:10px}
-  .tool-head img{width:22px;height:22px;border-radius:6px;background:var(--surface2)}
+  .tool-head img{width:22px;height:22px;border-radius:6px;background:var(--surface2);flex-shrink:0}
+  .tool-name{overflow-wrap:anywhere}
   .tool-name{font-weight:700;font-size:15.5px;color:var(--text);line-height:1.3}
   .tool-name:hover{color:var(--accent);text-decoration:none}
   .tool p{margin:0;color:var(--muted);font-size:14px;flex:1}
@@ -69,13 +76,35 @@
   .noresults{display:none;text-align:center;color:var(--muted);padding:34px 0;font-size:16px}
   footer{border-top:1px solid var(--border);margin-top:40px}
   .foot-in{max-width:1120px;margin:0 auto;padding:22px 20px;color:var(--muted);font-size:14px;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between}
+  .icon-btn{width:38px;height:38px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:16px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+  @media (max-width:680px){
+    .topbar-in{flex-wrap:wrap;padding:10px 14px;gap:8px}
+    .logo{font-size:15.5px}
+    .logo-mark{width:26px;height:26px;font-size:14px}
+    .btn{padding:7px 12px;font-size:13px}
+    .btn.hide-mobile{display:none}
+    .hero{padding:38px 16px 32px}
+    .hero p{font-size:15.5px}
+    .hero .btn{display:flex;justify-content:center;max-width:320px;margin:8px auto 0}
+    .stats{gap:8px;margin-top:20px}
+    .stat{font-size:12.5px;padding:5px 11px}
+    .wrap{padding:20px 14px 6px}
+    .toolbar{position:static;padding-top:4px}
+    .grid{grid-template-columns:1fr}
+    .cat{scroll-margin-top:16px;margin-top:24px}
+    .cat h2{font-size:19px}
+    .cta{padding:26px 18px}
+    .cta h2{font-size:22px}
+    .foot-in{flex-direction:column;gap:4px}
+  }
 </style>
 </head>
 <body>
 <div class="topbar"><div class="topbar-in">
   <a class="logo" href="{{ '/' | relative_url }}"><span class="logo-mark">🧰</span> Awesome Online Tools</a>
   <span class="spacer"></span>
-  <a class="btn" href="https://utilzyhub.com/">By UtilzyHub</a>
+  <a class="btn hide-mobile" href="https://utilzyhub.com/">By UtilzyHub</a>
+  <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch dark or light theme">🌙</button>
   <a class="btn primary" href="https://github.com/utilzyhubtools/awesome-online-tools">⭐ Star on GitHub</a>
 </div></div>
 
@@ -99,6 +128,22 @@
 </div></footer>
 
 <script>
+  var toggle = document.getElementById('themeToggle');
+  function currentTheme() {
+    var saved = document.documentElement.getAttribute('data-theme');
+    if (saved) return saved;
+    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  function paintToggle() { if (toggle) toggle.textContent = currentTheme() === 'dark' ? '☀️' : '🌙'; }
+  if (toggle) {
+    paintToggle();
+    toggle.addEventListener('click', function () {
+      var next = currentTheme() === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('aot-theme', next); } catch (e) {}
+      paintToggle();
+    });
+  }
   var input = document.getElementById('toolSearch');
   if (input) {
     input.addEventListener('input', function () {
