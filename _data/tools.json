@@ -110,5 +110,85 @@
     "name": "JSONLint",
     "pricing": "Free",
     "url": "https://jsonlint.com/"
+  },
+  {
+    "name": "iLovePDF",
+    "url": "https://www.ilovepdf.com/",
+    "description": "Online PDF toolset to merge, split, compress, convert and sign PDF files, used by hundreds of millions monthly.",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "featured": true
+  },
+  {
+    "name": "Smallpdf",
+    "url": "https://smallpdf.com/",
+    "description": "Popular online PDF platform to compress, convert, merge, split, edit and sign PDF documents in the browser.",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "featured": true
+  },
+  {
+    "name": "Remove.bg",
+    "url": "https://www.remove.bg/",
+    "description": "Remove the background from any image automatically in seconds using AI, with free low-resolution downloads.",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "featured": true
+  },
+  {
+    "name": "iLoveIMG",
+    "url": "https://www.iloveimg.com/",
+    "description": "Online image toolset to compress, resize, crop, convert and edit photos and images in bulk.",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "featured": true
+  },
+  {
+    "name": "Photopea",
+    "url": "https://www.photopea.com/",
+    "description": "Advanced online photo editor that opens PSD, AI, XD and RAW files and runs entirely in the browser.",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "featured": true
+  },
+  {
+    "name": "Convertio",
+    "url": "https://convertio.co/",
+    "description": "Online file converter supporting over 300 formats across documents, images, audio, video, ebooks and archives.",
+    "category": "File Converters",
+    "pricing": "Freemium",
+    "featured": true
+  },
+  {
+    "name": "CloudConvert",
+    "url": "https://cloudconvert.com/",
+    "description": "Online converter for more than 200 file formats including documents, images, video, audio, ebooks and spreadsheets.",
+    "category": "File Converters",
+    "pricing": "Freemium",
+    "featured": true
+  },
+  {
+    "name": "Canva",
+    "url": "https://www.canva.com/",
+    "description": "Hugely popular online design platform for social media posts, presentations, logos, posters and videos with templates.",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "featured": true
+  },
+  {
+    "name": "DeepL Translator",
+    "url": "https://www.deepl.com/",
+    "description": "AI-powered translator known for natural, accurate translations across more than 30 languages for text and documents.",
+    "category": "Language Tools",
+    "pricing": "Freemium",
+    "featured": true
+  },
+  {
+    "name": "Calculator.net",
+    "url": "https://www.calculator.net/",
+    "description": "Large collection of free online calculators for finance, math, health, unit conversions and everyday calculations.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": true
   }
 ]
