@@ -7,24 +7,115 @@
 <meta name="description" content="{{ site.description }}">
 {% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
 <style>
-  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:880px;margin:0 auto;padding:24px 16px;line-height:1.6;color:#1a1a1a}
-  a{color:#0b57d0}
-  .tool{border:1px solid #e3e3e3;border-radius:10px;padding:14px 16px;margin:10px 0}
-  .badge{background:#fff3cd;border:1px solid #e6c200;border-radius:6px;padding:1px 7px;font-size:12px}
-  .price{color:#555;font-size:14px}
-  header,footer{color:#555}
+  :root{
+    --bg:#f6f7fb; --surface:#ffffff; --surface2:#eef1f8; --text:#131722; --muted:#5b6474;
+    --border:#e3e7f0; --accent:#6d28d9; --accent2:#2563eb; --gold:#b45309; --goldbg:#fef3c7;
+    --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px -12px rgba(16,24,40,.12);
+    --radius:16px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0b0e14; --surface:#141926; --surface2:#1b2233; --text:#eef1f8; --muted:#9aa5b8;
+      --border:#232c42; --gold:#fbbf24; --goldbg:#2a2107;
+      --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -12px rgba(0,0,0,.5); }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif;background:var(--bg);color:var(--text);margin:0;line-height:1.6}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 82%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+  .topbar-in{max-width:1120px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:12px}
+  .logo{font-weight:800;font-size:18px;color:var(--text);display:flex;align-items:center;gap:9px}
+  .logo:hover{text-decoration:none}
+  .logo-mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:16px}
+  .topbar .spacer{flex:1}
+  .btn{display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid var(--border);background:var(--surface);color:var(--text)}
+  .btn:hover{text-decoration:none;border-color:var(--accent)}
+  .btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none}
+  .hero{background:linear-gradient(135deg,#6d28d9 0%,#2563eb 60%,#0ea5e9 100%);color:#fff;padding:56px 20px 46px;text-align:center}
+  .hero h1{font-size:clamp(30px,5vw,46px);margin:0 0 10px;line-height:1.15;letter-spacing:-.02em}
+  .hero p{max-width:640px;margin:0 auto 22px;color:rgba(255,255,255,.88);font-size:17px}
+  .hero .btn{font-size:15px;padding:11px 20px}
+  .btn.ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45)}
+  .stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+  .stat{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:600}
+  .wrap{max-width:1120px;margin:0 auto;padding:28px 20px 10px}
+  .toolbar{position:sticky;top:57px;z-index:15;background:var(--bg);padding:14px 0 10px}
+  .search{width:100%;padding:13px 18px;font-size:16px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);box-shadow:var(--shadow);outline:none}
+  .search:focus{border-color:var(--accent)}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .chip{font-size:13px;font-weight:600;padding:6px 13px;border-radius:999px;background:var(--surface);border:1px solid var(--border);color:var(--muted)}
+  .chip:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+  .cat{margin:30px 0 6px;scroll-margin-top:130px}
+  .cat h2{font-size:22px;margin:0 0 4px;letter-spacing:-.01em}
+  .cat .count{color:var(--muted);font-size:13.5px;font-weight:600}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:14px;margin-top:14px}
+  .tool{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:7px;transition:transform .15s ease,border-color .15s ease}
+  .tool:hover{transform:translateY(-3px);border-color:var(--accent)}
+  .tool.featured{border-color:var(--gold);background:linear-gradient(180deg,var(--goldbg),var(--surface) 55%)}
+  .tool-head{display:flex;align-items:center;gap:10px}
+  .tool-head img{width:22px;height:22px;border-radius:6px;background:var(--surface2)}
+  .tool-name{font-weight:700;font-size:15.5px;color:var(--text);line-height:1.3}
+  .tool-name:hover{color:var(--accent);text-decoration:none}
+  .tool p{margin:0;color:var(--muted);font-size:14px;flex:1}
+  .meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .badge{background:var(--goldbg);color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:1px 9px;font-size:11.5px;font-weight:700}
+  .price{font-size:12px;font-weight:600;color:var(--muted);background:var(--surface2);border-radius:999px;padding:2px 9px}
+  .visit{font-size:13.5px;font-weight:700}
+  .cta{background:linear-gradient(135deg,#6d28d9,#2563eb);color:#fff;border-radius:20px;padding:34px 26px;text-align:center;margin:44px 0 10px}
+  .cta h2{margin:0 0 8px;font-size:26px}
+  .cta p{color:rgba(255,255,255,.88);max-width:620px;margin:0 auto 18px}
+  .cta ul{text-align:left;max-width:520px;margin:0 auto 20px;color:rgba(255,255,255,.92)}
+  .noresults{display:none;text-align:center;color:var(--muted);padding:34px 0;font-size:16px}
+  footer{border-top:1px solid var(--border);margin-top:40px}
+  .foot-in{max-width:1120px;margin:0 auto;padding:22px 20px;color:var(--muted);font-size:14px;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between}
 </style>
 </head>
 <body>
-<header>
-  <h1>{{ site.title }}</h1>
+<div class="topbar"><div class="topbar-in">
+  <a class="logo" href="{{ '/' | relative_url }}"><span class="logo-mark">🧰</span> Awesome Online Tools</a>
+  <span class="spacer"></span>
+  <a class="btn" href="https://utilzyhub.com/">By UtilzyHub</a>
+  <a class="btn primary" href="https://github.com/utilzyhubtools/awesome-online-tools">⭐ Star on GitHub</a>
+</div></div>
+
+<header class="hero">
+  <h1>Awesome Online Tools</h1>
   <p>{{ site.description }}</p>
-  <p><a href="https://github.com/utilzyhubtools/awesome-online-tools">⭐ Star / submit your tool on GitHub</a></p>
+  <a class="btn ghost" href="#tools">🔍 Browse tools</a>
+  <a class="btn ghost" href="https://github.com/utilzyhubtools/awesome-online-tools/issues/new/choose">➕ Submit your tool — free</a>
+  <div class="stats">
+    <span class="stat">{{ site.data.tools | size }} tools listed</span>
+    <span class="stat">{{ site.data.tools | group_by: "category" | size }} categories</span>
+    <span class="stat">Free listings · Dofollow link</span>
+  </div>
 </header>
-<main>{{ content }}</main>
-<footer>
-  <hr>
-  <p>Maintained by <a href="https://utilzyhub.com/">UtilzyHub</a>. Free listings here — featured placements are available on UtilzyHub's Best Tools guides.</p>
-</footer>
+
+<main class="wrap" id="tools">{{ content }}</main>
+
+<footer><div class="foot-in">
+  <span>Maintained by <a href="https://utilzyhub.com/">UtilzyHub</a> · Featured placements are available on UtilzyHub's Best Tools guides.</span>
+  <span><a href="https://github.com/utilzyhubtools/awesome-online-tools">GitHub</a> · <a href="{{ '/sitemap.xml' | relative_url }}">Sitemap</a></span>
+</div></footer>
+
+<script>
+  var input = document.getElementById('toolSearch');
+  if (input) {
+    input.addEventListener('input', function () {
+      var q = input.value.trim().toLowerCase(), anyVisible = false;
+      document.querySelectorAll('.tool').forEach(function (card) {
+        var hit = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+        card.style.display = hit ? '' : 'none';
+        if (hit) anyVisible = true;
+      });
+      document.querySelectorAll('.cat').forEach(function (sec) {
+        var visible = sec.querySelectorAll('.tool:not([style*="none"])').length;
+        sec.style.display = visible ? '' : 'none';
+      });
+      var nr = document.getElementById('noResults');
+      if (nr) nr.style.display = anyVisible ? 'none' : 'block';
+    });
+  }
+</script>
 </body>
 </html>
