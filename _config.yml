@@ -1,0 +1,7 @@
+title: Awesome Online Tools
+description: A curated list of free online tools — submit yours and get listed on GitHub and on our website.
+baseurl: "/awesome-online-tools"
+url: "https://utilzyhubtools.github.io"
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
