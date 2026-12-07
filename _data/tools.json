@@ -1,1 +1,114 @@
-[{"category":"Network Tools","description":"Free internet speed test for download, upload, ping and jitter. No signup, runs in your browser.","featured":true,"name":"UtilzyHub Internet Speed Test","pricing":"Free","url":"https://utilzyhub.com/network-tools/internet-speed-test/"},{"category":"Network Tools","description":"Well-known internet speed test with a large global server network and saved result history.","featured":false,"name":"Speedtest by Ookla","pricing":"Free","url":"https://www.speedtest.net/"},{"category":"Network Tools","description":"Simple one-click speed test from Netflix that starts measuring as soon as the page opens.","featured":false,"name":"Fast.com","pricing":"Free","url":"https://fast.com/"},{"category":"Network Tools","description":"Detailed speed and latency diagnostics including download, upload, ping and jitter breakdowns.","featured":false,"name":"Cloudflare Speed Test","pricing":"Free","url":"https://speed.cloudflare.com/"},{"category":"TikTok Tools","description":"Calculate a TikTok account's engagement rate by followers and by views, free with no signup.","featured":true,"name":"UtilzyHub TikTok Engagement Rate Calculator","pricing":"Free","url":"https://utilzyhub.com/"},{"category":"TikTok Tools","description":"TikTok analytics platform for tracking accounts, engagement and influencer performance.","featured":false,"name":"Exolyt","pricing":"Freemium","url":"https://exolyt.com/"},{"category":"TikTok Tools","description":"Social media statistics and analytics for TikTok, YouTube, Instagram and other platforms.","featured":false,"name":"Social Blade","pricing":"Freemium","url":"https://socialblade.com/"},{"category":"Image Tools","description":"Convert images to WebP format in your browser for smaller, faster-loading website images.","featured":true,"name":"UtilzyHub Image to WebP Converter","pricing":"Free","url":"https://utilzyhub.com/"},{"category":"Image Tools","description":"Popular online image compressor for PNG, JPG and WebP files using smart lossy compression.","featured":false,"name":"TinyPNG","pricing":"Freemium","url":"https://tinypng.com/"},{"category":"Image Tools","description":"Image compression and conversion tool from Google that runs entirely in your browser.","featured":false,"name":"Squoosh","pricing":"Free","url":"https://squoosh.app/"},{"category":"Finance Tools","description":"Calculate GST in India with automatic CGST, SGST and IGST split for any amount and rate.","featured":true,"name":"UtilzyHub GST Calculator","pricing":"Free","url":"https://utilzyhub.com/finance-tools/gst-calculator/"},{"category":"Developer Tools","description":"Format, beautify and validate JSON data online, free and private in your browser.","featured":true,"name":"UtilzyHub JSON Formatter & Validator","pricing":"Free","url":"https://utilzyhub.com/"},{"category":"Developer Tools","description":"Long-running online JSON validator and formatter for checking JSON syntax errors.","featured":false,"name":"JSONLint","pricing":"Free","url":"https://jsonlint.com/"}]
+[
+  {
+    "category": "Network Tools",
+    "description": "Free internet speed test for download, upload, ping and jitter. No signup, runs in your browser.",
+    "featured": true,
+    "name": "UtilzyHub Internet Speed Test",
+    "pricing": "Free",
+    "url": "https://utilzyhub.com/network-tools/internet-speed-test/"
+  },
+  {
+    "category": "Network Tools",
+    "description": "Well-known internet speed test with a large global server network and saved result history.",
+    "featured": false,
+    "name": "Speedtest by Ookla",
+    "pricing": "Free",
+    "url": "https://www.speedtest.net/"
+  },
+  {
+    "category": "Network Tools",
+    "description": "Simple one-click speed test from Netflix that starts measuring as soon as the page opens.",
+    "featured": false,
+    "name": "Fast.com",
+    "pricing": "Free",
+    "url": "https://fast.com/"
+  },
+  {
+    "category": "Network Tools",
+    "description": "Detailed speed and latency diagnostics including download, upload, ping and jitter breakdowns.",
+    "featured": false,
+    "name": "Cloudflare Speed Test",
+    "pricing": "Free",
+    "url": "https://speed.cloudflare.com/"
+  },
+  {
+    "category": "TikTok Tools",
+    "description": "Calculate a TikTok account's engagement rate by followers and by views, free with no signup.",
+    "featured": true,
+    "name": "UtilzyHub TikTok Engagement Rate Calculator",
+    "pricing": "Free",
+    "url": "https://utilzyhub.com/seo-tools/tiktok-engagement-rate-calculator/"
+  },
+  {
+    "name": "UtilzyHub TikTok Influencer Earnings Calculator",
+    "url": "https://utilzyhub.com/finance-tools/tiktok-influencer-earnings-calculator/",
+    "description": "Estimate a TikTok creator's earnings and brand deal rates from followers and engagement, free with no signup.",
+    "category": "TikTok Tools",
+    "pricing": "Free",
+    "featured": true
+  },
+  {
+    "category": "TikTok Tools",
+    "description": "TikTok analytics platform for tracking accounts, engagement and influencer performance.",
+    "featured": false,
+    "name": "Exolyt",
+    "pricing": "Freemium",
+    "url": "https://exolyt.com/"
+  },
+  {
+    "category": "TikTok Tools",
+    "description": "Social media statistics and analytics for TikTok, YouTube, Instagram and other platforms.",
+    "featured": false,
+    "name": "Social Blade",
+    "pricing": "Freemium",
+    "url": "https://socialblade.com/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Convert images to WebP format in your browser for smaller, faster-loading website images.",
+    "featured": true,
+    "name": "UtilzyHub Image to WebP Converter",
+    "pricing": "Free",
+    "url": "https://utilzyhub.com/image-tools/image-to-webp-converter/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Popular online image compressor for PNG, JPG and WebP files using smart lossy compression.",
+    "featured": false,
+    "name": "TinyPNG",
+    "pricing": "Freemium",
+    "url": "https://tinypng.com/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Image compression and conversion tool from Google that runs entirely in your browser.",
+    "featured": false,
+    "name": "Squoosh",
+    "pricing": "Free",
+    "url": "https://squoosh.app/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Calculate GST in India with automatic CGST, SGST and IGST split for any amount and rate.",
+    "featured": true,
+    "name": "UtilzyHub GST Calculator",
+    "pricing": "Free",
+    "url": "https://utilzyhub.com/finance-tools/gst-calculator/"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Format, beautify and validate JSON data online, free and private in your browser.",
+    "featured": true,
+    "name": "UtilzyHub JSON Formatter & Validator",
+    "pricing": "Free",
+    "url": "https://utilzyhub.com/developer-tools/json-formatter-validator/"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Long-running online JSON validator and formatter for checking JSON syntax errors.",
+    "featured": false,
+    "name": "JSONLint",
+    "pricing": "Free",
+    "url": "https://jsonlint.com/"
+  }
+]
