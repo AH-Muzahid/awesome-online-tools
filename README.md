@@ -22,13 +22,14 @@ A curated list of genuinely useful free online tools — calculators, converters
 
 ### TikTok Tools
 
-- [UtilzyHub TikTok Engagement Rate Calculator](https://utilzyhub.com/) ⭐ — Calculate a TikTok account's engagement rate by followers and by views, free with no signup. _Free_
+- [UtilzyHub TikTok Engagement Rate Calculator](https://utilzyhub.com/seo-tools/tiktok-engagement-rate-calculator/) ⭐ — Calculate a TikTok account's engagement rate by followers and by views, free with no signup. _Free_
+- [UtilzyHub TikTok Influencer Earnings Calculator](https://utilzyhub.com/finance-tools/tiktok-influencer-earnings-calculator/) ⭐ — Estimate a TikTok creator's earnings and brand deal rates from followers and engagement, free with no signup. _Free_
 - [Exolyt](https://exolyt.com/) — TikTok analytics platform for tracking accounts, engagement and influencer performance. _Freemium_
 - [Social Blade](https://socialblade.com/) — Social media statistics and analytics for TikTok, YouTube, Instagram and other platforms. _Freemium_
 
 ### Image Tools
 
-- [UtilzyHub Image to WebP Converter](https://utilzyhub.com/) ⭐ — Convert images to WebP format in your browser for smaller, faster-loading website images. _Free_
+- [UtilzyHub Image to WebP Converter](https://utilzyhub.com/image-tools/image-to-webp-converter/) ⭐ — Convert images to WebP format in your browser for smaller, faster-loading website images. _Free_
 - [TinyPNG](https://tinypng.com/) — Popular online image compressor for PNG, JPG and WebP files using smart lossy compression. _Freemium_
 - [Squoosh](https://squoosh.app/) — Image compression and conversion tool from Google that runs entirely in your browser. _Free_
 
@@ -38,7 +39,7 @@ A curated list of genuinely useful free online tools — calculators, converters
 
 ### Developer Tools
 
-- [UtilzyHub JSON Formatter & Validator](https://utilzyhub.com/) ⭐ — Format, beautify and validate JSON data online, free and private in your browser. _Free_
+- [UtilzyHub JSON Formatter & Validator](https://utilzyhub.com/developer-tools/json-formatter-validator/) ⭐ — Format, beautify and validate JSON data online, free and private in your browser. _Free_
 - [JSONLint](https://jsonlint.com/) — Long-running online JSON validator and formatter for checking JSON syntax errors. _Free_
 <!-- TOOLS-END -->
 
