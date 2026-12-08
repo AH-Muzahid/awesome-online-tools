@@ -56,7 +56,7 @@
     "url": "https://exolyt.com/"
   },
   {
-    "category": "TikTok Tools",
+    "category": "Social Media Tools",
     "description": "Social media statistics and analytics for TikTok, YouTube, Instagram and other platforms.",
     "featured": false,
     "name": "Social Blade",
@@ -200,7 +200,7 @@
     "url": "https://www.calculator.net/"
   },
   {
-    "category": "AI Tools",
+    "category": "AI Chatbots",
     "description": "OpenAI's hugely popular AI chatbot for writing, coding, research, analysis and everyday questions in natural conversation.",
     "featured": true,
     "name": "ChatGPT",
@@ -208,7 +208,7 @@
     "url": "https://chatgpt.com/"
   },
   {
-    "category": "AI Tools",
+    "category": "AI Chatbots",
     "description": "Google's AI assistant for writing, brainstorming, coding, summaries and multimodal questions with images and documents.",
     "featured": true,
     "name": "Google Gemini",
@@ -216,7 +216,7 @@
     "url": "https://gemini.google.com/"
   },
   {
-    "category": "AI Tools",
+    "category": "AI Chatbots",
     "description": "Anthropic's AI assistant known for thoughtful writing, coding help, document analysis and long conversations.",
     "featured": true,
     "name": "Claude",
@@ -232,7 +232,7 @@
     "url": "https://www.perplexity.ai/"
   },
   {
-    "category": "AI Tools",
+    "category": "AI Media Tools",
     "description": "Leading AI image generator that turns text prompts into high-quality illustrations, photos and artwork.",
     "featured": true,
     "name": "Midjourney",
@@ -240,7 +240,7 @@
     "url": "https://www.midjourney.com/"
   },
   {
-    "category": "AI Tools",
+    "category": "AI Media Tools",
     "description": "AI platform for generating images, game assets, illustrations and videos from text prompts with fine control.",
     "featured": true,
     "name": "Leonardo AI",
@@ -552,7 +552,7 @@
     "url": "https://www.wolframalpha.com/"
   },
   {
-    "category": "Calculator Tools",
+    "category": "Education Tools",
     "description": "Beautiful free graphing calculator used by millions of students and teachers to plot functions and explore math.",
     "featured": true,
     "name": "Desmos",
@@ -576,7 +576,7 @@
     "url": "https://translate.google.com/"
   },
   {
-    "category": "Language Tools",
+    "category": "Education Tools",
     "description": "The world's most popular language learning platform with free gamified lessons for dozens of languages.",
     "featured": true,
     "name": "Duolingo",
@@ -600,7 +600,7 @@
     "url": "https://hypeauditor.com/"
   },
   {
-    "category": "AI Tools",
+    "category": "AI Chatbots",
     "description": "xAI's AI assistant with real-time knowledge from X, known for direct answers, reasoning and image generation.",
     "featured": true,
     "name": "Grok",
@@ -608,7 +608,7 @@
     "url": "https://grok.com/"
   },
   {
-    "category": "AI Tools",
+    "category": "AI Chatbots",
     "description": "Chinese AI chatbot known for strong reasoning and coding abilities, offering free access to powerful language models.",
     "featured": true,
     "name": "DeepSeek",
@@ -616,7 +616,7 @@
     "url": "https://chat.deepseek.com/"
   },
   {
-    "category": "AI Tools",
+    "category": "AI Chatbots",
     "description": "Microsoft's AI assistant for answers, writing, summaries and image creation, built into Windows, Edge and Office.",
     "featured": true,
     "name": "Microsoft Copilot",
@@ -624,7 +624,7 @@
     "url": "https://copilot.microsoft.com/"
   },
   {
-    "category": "AI Tools",
+    "category": "AI Chatbots",
     "description": "Platform to chat with many AI models and bots including GPT, Claude and Gemini in one place.",
     "featured": true,
     "name": "Poe",
@@ -632,7 +632,7 @@
     "url": "https://poe.com/"
   },
   {
-    "category": "AI Tools",
+    "category": "AI Media Tools",
     "description": "Leading AI video platform to generate and edit videos from text and images with professional creative tools.",
     "featured": true,
     "name": "Runway",
@@ -640,7 +640,7 @@
     "url": "https://runwayml.com/"
   },
   {
-    "category": "AI Tools",
+    "category": "AI Media Tools",
     "description": "AI music generator that creates full songs with vocals and lyrics from a simple text prompt.",
     "featured": true,
     "name": "Suno",
@@ -648,7 +648,7 @@
     "url": "https://suno.com/"
   },
   {
-    "category": "AI Tools",
+    "category": "AI Media Tools",
     "description": "AI voice platform for realistic text-to-speech, voice cloning and dubbing used by creators and publishers worldwide.",
     "featured": true,
     "name": "ElevenLabs",
@@ -992,7 +992,7 @@
     "url": "https://dictionary.cambridge.org/"
   },
   {
-    "category": "Design Tools",
+    "category": "Color Tools",
     "description": "Super popular color palette generator to create, explore and save perfect color schemes for design projects.",
     "featured": false,
     "name": "Coolors",
@@ -1008,7 +1008,7 @@
     "url": "https://huggingface.co/"
   },
   {
-    "category": "AI Tools",
+    "category": "AI Chatbots",
     "description": "Chat with AI characters for stories, learning, brainstorming and entertainment, used by hundreds of millions of visitors.",
     "featured": false,
     "name": "Character AI",
@@ -1024,7 +1024,7 @@
     "url": "https://gamma.app/"
   },
   {
-    "category": "AI Tools",
+    "category": "AI Media Tools",
     "description": "AI image generator especially strong at rendering accurate text inside posters, logos and social media graphics.",
     "featured": false,
     "name": "Ideogram",
@@ -1206,5 +1206,85 @@
     "name": "Metric Conversions",
     "pricing": "Free",
     "url": "https://www.metric-conversions.org/"
+  },
+  {
+    "category": "Social Media Tools",
+    "description": "Social media management platform to schedule posts, track performance and manage multiple accounts across networks from one simple dashboard.",
+    "featured": false,
+    "name": "Buffer",
+    "pricing": "Freemium",
+    "url": "https://buffer.com/"
+  },
+  {
+    "category": "Social Media Tools",
+    "description": "Social media management platform for scheduling posts, monitoring conversations and measuring results across all your social networks.",
+    "featured": false,
+    "name": "Hootsuite",
+    "pricing": "Freemium",
+    "url": "https://www.hootsuite.com/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "All-in-one workspace for notes, documents, wikis, projects and tasks used by teams and individuals to organize their work.",
+    "featured": false,
+    "name": "Notion",
+    "pricing": "Freemium",
+    "url": "https://www.notion.com/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Popular task manager and to-do list app for organizing tasks, projects and reminders across all your devices.",
+    "featured": false,
+    "name": "Todoist",
+    "pricing": "Freemium",
+    "url": "https://todoist.com/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Automation platform that connects thousands of apps and moves information between them with automated workflows called Zaps.",
+    "featured": false,
+    "name": "Zapier",
+    "pricing": "Freemium",
+    "url": "https://zapier.com/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Scheduling platform that lets people book meetings with you based on your real-time availability, without back-and-forth emails.",
+    "featured": false,
+    "name": "Calendly",
+    "pricing": "Freemium",
+    "url": "https://calendly.com/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Free learning platform with courses, lessons and practice exercises in math, science, computing, humanities and more for all ages.",
+    "featured": false,
+    "name": "Khan Academy",
+    "pricing": "Free",
+    "url": "https://www.khanacademy.org/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Study platform with flashcards, practice tests and learning games created by students and teachers for almost any subject.",
+    "featured": false,
+    "name": "Quizlet",
+    "pricing": "Freemium",
+    "url": "https://quizlet.com/"
+  },
+  {
+    "category": "Color Tools",
+    "description": "Color scheme designer to create harmonious color palettes using color theory rules, with live previews and export options.",
+    "featured": false,
+    "name": "Paletton",
+    "pricing": "Free",
+    "url": "https://paletton.com/"
+  },
+  {
+    "category": "Color Tools",
+    "description": "Adobe's color wheel tool to create, explore and save color palettes and themes, with extraction from uploaded images.",
+    "featured": false,
+    "name": "Adobe Color",
+    "pricing": "Free",
+    "url": "https://color.adobe.com/"
   }
 ]
