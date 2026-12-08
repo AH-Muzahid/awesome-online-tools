@@ -130,7 +130,7 @@
   {
     "category": "PDF Tools",
     "description": "Online PDF toolset to merge, split, compress, convert and sign PDF files, used by hundreds of millions monthly.",
-    "featured": true,
+    "featured": false,
     "name": "iLovePDF",
     "pricing": "Freemium",
     "url": "https://www.ilovepdf.com/"
@@ -138,7 +138,7 @@
   {
     "category": "PDF Tools",
     "description": "Popular online PDF platform to compress, convert, merge, split, edit and sign PDF documents in the browser.",
-    "featured": true,
+    "featured": false,
     "name": "Smallpdf",
     "pricing": "Freemium",
     "url": "https://smallpdf.com/"
@@ -146,7 +146,7 @@
   {
     "category": "Image Tools",
     "description": "Remove the background from any image automatically in seconds using AI, with free low-resolution downloads.",
-    "featured": true,
+    "featured": false,
     "name": "Remove.bg",
     "pricing": "Freemium",
     "url": "https://www.remove.bg/"
@@ -154,7 +154,7 @@
   {
     "category": "Image Tools",
     "description": "Online image toolset to compress, resize, crop, convert and edit photos and images in bulk.",
-    "featured": true,
+    "featured": false,
     "name": "iLoveIMG",
     "pricing": "Freemium",
     "url": "https://www.iloveimg.com/"
@@ -162,7 +162,7 @@
   {
     "category": "Image Tools",
     "description": "Advanced online photo editor that opens PSD, AI, XD and RAW files and runs entirely in the browser.",
-    "featured": true,
+    "featured": false,
     "name": "Photopea",
     "pricing": "Freemium",
     "url": "https://www.photopea.com/"
@@ -170,7 +170,7 @@
   {
     "category": "File Converters",
     "description": "Online file converter supporting over 300 formats across documents, images, audio, video, ebooks and archives.",
-    "featured": true,
+    "featured": false,
     "name": "Convertio",
     "pricing": "Freemium",
     "url": "https://convertio.co/"
@@ -178,7 +178,7 @@
   {
     "category": "File Converters",
     "description": "Online converter for more than 200 file formats including documents, images, video, audio, ebooks and spreadsheets.",
-    "featured": true,
+    "featured": false,
     "name": "CloudConvert",
     "pricing": "Freemium",
     "url": "https://cloudconvert.com/"
@@ -186,7 +186,7 @@
   {
     "category": "Design Tools",
     "description": "Hugely popular online design platform for social media posts, presentations, logos, posters and videos with templates.",
-    "featured": true,
+    "featured": false,
     "name": "Canva",
     "pricing": "Freemium",
     "url": "https://www.canva.com/"
@@ -194,7 +194,7 @@
   {
     "category": "Language Tools",
     "description": "AI-powered translator known for natural, accurate translations across more than 30 languages for text and documents.",
-    "featured": true,
+    "featured": false,
     "name": "DeepL Translator",
     "pricing": "Freemium",
     "url": "https://www.deepl.com/"
@@ -202,7 +202,7 @@
   {
     "category": "Calculator Tools",
     "description": "Large collection of free online calculators for finance, math, health, unit conversions and everyday calculations.",
-    "featured": true,
+    "featured": false,
     "name": "Calculator.net",
     "pricing": "Free",
     "url": "https://www.calculator.net/"
@@ -210,7 +210,7 @@
   {
     "category": "AI Chatbots",
     "description": "OpenAI's hugely popular AI chatbot for writing, coding, research, analysis and everyday questions in natural conversation.",
-    "featured": true,
+    "featured": false,
     "name": "ChatGPT",
     "pricing": "Freemium",
     "url": "https://chatgpt.com/"
@@ -218,7 +218,7 @@
   {
     "category": "AI Chatbots",
     "description": "Google's AI assistant for writing, brainstorming, coding, summaries and multimodal questions with images and documents.",
-    "featured": true,
+    "featured": false,
     "name": "Google Gemini",
     "pricing": "Freemium",
     "url": "https://gemini.google.com/"
@@ -226,7 +226,7 @@
   {
     "category": "AI Chatbots",
     "description": "Anthropic's AI assistant known for thoughtful writing, coding help, document analysis and long conversations.",
-    "featured": true,
+    "featured": false,
     "name": "Claude",
     "pricing": "Freemium",
     "url": "https://claude.ai/"
@@ -234,7 +234,7 @@
   {
     "category": "AI Tools",
     "description": "AI answer engine that searches the web live and answers questions with cited sources and links.",
-    "featured": true,
+    "featured": false,
     "name": "Perplexity AI",
     "pricing": "Freemium",
     "url": "https://www.perplexity.ai/"
@@ -242,7 +242,7 @@
   {
     "category": "AI Media Tools",
     "description": "Leading AI image generator that turns text prompts into high-quality illustrations, photos and artwork.",
-    "featured": true,
+    "featured": false,
     "name": "Midjourney",
     "pricing": "Paid",
     "url": "https://www.midjourney.com/"
@@ -250,7 +250,7 @@
   {
     "category": "AI Media Tools",
     "description": "AI platform for generating images, game assets, illustrations and videos from text prompts with fine control.",
-    "featured": true,
+    "featured": false,
     "name": "Leonardo AI",
     "pricing": "Freemium",
     "url": "https://leonardo.ai/"
@@ -274,7 +274,7 @@
   {
     "category": "Developer Tools",
     "description": "Online code editor and community for front-end developers to build, test and share HTML, CSS and JavaScript.",
-    "featured": true,
+    "featured": false,
     "name": "CodePen",
     "pricing": "Freemium",
     "url": "https://codepen.io/"
@@ -290,7 +290,7 @@
   {
     "category": "Developer Tools",
     "description": "Popular online regular expression tester and debugger with explanations, reference and community patterns library.",
-    "featured": true,
+    "featured": false,
     "name": "Regex101",
     "pricing": "Free",
     "url": "https://regex101.com/"
@@ -298,7 +298,7 @@
   {
     "category": "Developer Tools",
     "description": "Compare two texts, files or code versions online and instantly highlight every difference between them.",
-    "featured": true,
+    "featured": false,
     "name": "Diffchecker",
     "pricing": "Freemium",
     "url": "https://www.diffchecker.com/"
@@ -306,7 +306,7 @@
   {
     "category": "Developer Tools",
     "description": "Widely used online JSON formatter, validator and beautifier with tree view, minify and error highlighting.",
-    "featured": true,
+    "featured": false,
     "name": "JSONFormatter.org",
     "pricing": "Free",
     "url": "https://jsonformatter.org/"
@@ -314,7 +314,7 @@
   {
     "category": "Image Tools",
     "description": "Browser photo editor with layers, effects and AI tools for quick professional-quality image editing online.",
-    "featured": true,
+    "featured": false,
     "name": "Pixlr",
     "pricing": "Freemium",
     "url": "https://pixlr.com/"
@@ -322,7 +322,7 @@
   {
     "category": "Image Tools",
     "description": "Popular online photo and video editor with filters, stickers, AI tools and design templates for creators.",
-    "featured": true,
+    "featured": false,
     "name": "Picsart",
     "pricing": "Freemium",
     "url": "https://picsart.com/"
@@ -330,7 +330,7 @@
   {
     "category": "Image Tools",
     "description": "Online photo editor and design maker for collages, posters, social posts and AI image enhancement.",
-    "featured": true,
+    "featured": false,
     "name": "Fotor",
     "pricing": "Freemium",
     "url": "https://www.fotor.com/"
@@ -338,7 +338,7 @@
   {
     "category": "Image Tools",
     "description": "Easy online photo editor, collage maker and graphic designer with effects, touch-up and artsy filters.",
-    "featured": true,
+    "featured": false,
     "name": "BeFunky",
     "pricing": "Freemium",
     "url": "https://www.befunky.com/"
@@ -346,7 +346,7 @@
   {
     "category": "Video Tools",
     "description": "Online video editor with subtitles, transcription, screen recording and AI tools for creators and teams.",
-    "featured": true,
+    "featured": false,
     "name": "VEED",
     "pricing": "Freemium",
     "url": "https://www.veed.io/"
@@ -354,7 +354,7 @@
   {
     "category": "Video Tools",
     "description": "Collaborative online video editor for memes, subtitles, resizing and social media content creation.",
-    "featured": true,
+    "featured": false,
     "name": "Kapwing",
     "pricing": "Freemium",
     "url": "https://www.kapwing.com/"
@@ -362,7 +362,7 @@
   {
     "category": "Video Tools",
     "description": "Simple free platform to upload, trim, edit and share short video clips online in seconds.",
-    "featured": true,
+    "featured": false,
     "name": "Streamable",
     "pricing": "Freemium",
     "url": "https://streamable.com/"
@@ -370,7 +370,7 @@
   {
     "category": "PDF Tools",
     "description": "Adobe's official online PDF tools to convert, compress, merge, split, sign and edit PDF files.",
-    "featured": true,
+    "featured": false,
     "name": "Adobe Acrobat Online",
     "pricing": "Freemium",
     "url": "https://www.adobe.com/acrobat/online.html"
@@ -378,7 +378,7 @@
   {
     "category": "PDF Tools",
     "description": "Online PDF editor and toolset to edit, convert, merge, split, compress and sign documents easily.",
-    "featured": true,
+    "featured": false,
     "name": "Sejda PDF",
     "pricing": "Freemium",
     "url": "https://www.sejda.com/"
@@ -386,7 +386,7 @@
   {
     "category": "PDF Tools",
     "description": "Completely free online PDF toolbox to merge, compress, convert, edit and protect PDF files without limits.",
-    "featured": true,
+    "featured": false,
     "name": "PDF24 Tools",
     "pricing": "Free",
     "url": "https://tools.pdf24.org/"
@@ -394,7 +394,7 @@
   {
     "category": "PDF Tools",
     "description": "Online PDF platform to convert, edit, merge, compress, split and e-sign PDF documents from anywhere.",
-    "featured": true,
+    "featured": false,
     "name": "Soda PDF",
     "pricing": "Freemium",
     "url": "https://www.sodapdf.com/"
@@ -402,7 +402,7 @@
   {
     "category": "File Converters",
     "description": "Online file converter for video, audio, images, documents and ebooks used by tens of millions monthly.",
-    "featured": true,
+    "featured": false,
     "name": "FreeConvert",
     "pricing": "Freemium",
     "url": "https://www.freeconvert.com/"
@@ -410,7 +410,7 @@
   {
     "category": "File Converters",
     "description": "Long-running online conversion service supporting over 1,200 file formats for documents, images, audio and video.",
-    "featured": true,
+    "featured": false,
     "name": "Zamzar",
     "pricing": "Freemium",
     "url": "https://www.zamzar.com/"
@@ -418,7 +418,7 @@
   {
     "category": "File Converters",
     "description": "Free online converter for media files, documents, ebooks and archives with detailed output settings control.",
-    "featured": true,
+    "featured": false,
     "name": "Online-Convert",
     "pricing": "Freemium",
     "url": "https://www.online-convert.com/"
@@ -426,7 +426,7 @@
   {
     "category": "SEO & Website Tools",
     "description": "Leading SEO platform with backlink analysis, keyword research, site audits and free webmaster tools.",
-    "featured": true,
+    "featured": false,
     "name": "Ahrefs",
     "pricing": "Freemium",
     "url": "https://ahrefs.com/"
@@ -434,7 +434,7 @@
   {
     "category": "SEO & Website Tools",
     "description": "All-in-one digital marketing platform for SEO, keyword research, competitor analysis and content marketing.",
-    "featured": true,
+    "featured": false,
     "name": "Semrush",
     "pricing": "Freemium",
     "url": "https://www.semrush.com/"
@@ -442,7 +442,7 @@
   {
     "category": "SEO & Website Tools",
     "description": "Website traffic analytics platform to check any site's visits, sources, ranking and audience insights.",
-    "featured": true,
+    "featured": false,
     "name": "Similarweb",
     "pricing": "Freemium",
     "url": "https://www.similarweb.com/"
@@ -450,7 +450,7 @@
   {
     "category": "SEO & Website Tools",
     "description": "Analyze website loading speed with performance scores, waterfall charts and detailed optimization recommendations.",
-    "featured": true,
+    "featured": false,
     "name": "GTmetrix",
     "pricing": "Freemium",
     "url": "https://gtmetrix.com/"
@@ -458,7 +458,7 @@
   {
     "category": "SEO & Website Tools",
     "description": "Google's free tool measuring page performance and Core Web Vitals with specific suggestions to fix issues.",
-    "featured": true,
+    "featured": false,
     "name": "PageSpeed Insights",
     "pricing": "Free",
     "url": "https://pagespeed.web.dev/"
@@ -466,7 +466,7 @@
   {
     "category": "SEO & Website Tools",
     "description": "SEO tool by Neil Patel for keyword ideas, content suggestions, site audits and competitor traffic analysis.",
-    "featured": true,
+    "featured": false,
     "name": "Ubersuggest",
     "pricing": "Freemium",
     "url": "https://neilpatel.com/ubersuggest/"
@@ -482,7 +482,7 @@
   {
     "category": "Writing Tools",
     "description": "Widely used AI writing assistant that checks grammar, spelling, tone and clarity across apps and websites.",
-    "featured": true,
+    "featured": false,
     "name": "Grammarly",
     "pricing": "Freemium",
     "url": "https://www.grammarly.com/"
@@ -490,7 +490,7 @@
   {
     "category": "Writing Tools",
     "description": "AI paraphrasing and writing platform with grammar checker, summarizer, plagiarism checker and citation generator tools.",
-    "featured": true,
+    "featured": false,
     "name": "QuillBot",
     "pricing": "Freemium",
     "url": "https://quillbot.com/"
@@ -498,7 +498,7 @@
   {
     "category": "Writing Tools",
     "description": "Simple popular tool to count words, characters and sentences and analyze readability of any text instantly.",
-    "featured": true,
+    "featured": false,
     "name": "WordCounter",
     "pricing": "Free",
     "url": "https://wordcounter.net/"
@@ -506,7 +506,7 @@
   {
     "category": "Writing Tools",
     "description": "Writing editor that highlights complex sentences and passive voice to make your writing bold and clear.",
-    "featured": true,
+    "featured": false,
     "name": "Hemingway Editor",
     "pricing": "Freemium",
     "url": "https://hemingwayapp.com/"
@@ -514,7 +514,7 @@
   {
     "category": "Network Tools",
     "description": "Long-running site to check your public IP address, location, ISP and run network diagnostic tools.",
-    "featured": true,
+    "featured": false,
     "name": "WhatIsMyIP.com",
     "pricing": "Free",
     "url": "https://www.whatismyip.com/"
@@ -522,7 +522,7 @@
   {
     "category": "Network Tools",
     "description": "Real-time outage tracker showing whether popular websites, apps and services are down for other users.",
-    "featured": true,
+    "featured": false,
     "name": "Downdetector",
     "pricing": "Free",
     "url": "https://downdetector.com/"
@@ -530,7 +530,7 @@
   {
     "category": "Network Tools",
     "description": "Check DNS propagation worldwide and look up DNS records, IP addresses and server information instantly.",
-    "featured": true,
+    "featured": false,
     "name": "DNS Checker",
     "pricing": "Free",
     "url": "https://dnschecker.org/"
@@ -538,7 +538,7 @@
   {
     "category": "Calculator Tools",
     "description": "Huge collection of over 3,000 free calculators covering finance, physics, math, health, construction and everyday problems.",
-    "featured": true,
+    "featured": false,
     "name": "Omni Calculator",
     "pricing": "Free",
     "url": "https://www.omnicalculator.com/"
@@ -546,7 +546,7 @@
   {
     "category": "Calculator Tools",
     "description": "Massively used unit conversion site for length, weight, temperature, currency and hundreds of other measurement units.",
-    "featured": true,
+    "featured": false,
     "name": "UnitConverters.net",
     "pricing": "Free",
     "url": "https://www.unitconverters.net/"
@@ -554,7 +554,7 @@
   {
     "category": "Calculator Tools",
     "description": "Online reference of calculators, converters and tables for math, electricity, web design and science topics.",
-    "featured": true,
+    "featured": false,
     "name": "RapidTables",
     "pricing": "Free",
     "url": "https://www.rapidtables.com/"
@@ -562,7 +562,7 @@
   {
     "category": "Calculator Tools",
     "description": "Computational knowledge engine that answers math, science, finance and factual questions with step-by-step solutions.",
-    "featured": true,
+    "featured": false,
     "name": "WolframAlpha",
     "pricing": "Freemium",
     "url": "https://www.wolframalpha.com/"
@@ -570,7 +570,7 @@
   {
     "category": "Education Tools",
     "description": "Beautiful free graphing calculator used by millions of students and teachers to plot functions and explore math.",
-    "featured": true,
+    "featured": false,
     "name": "Desmos",
     "pricing": "Free",
     "url": "https://www.desmos.com/"
@@ -578,7 +578,7 @@
   {
     "category": "Calculator Tools",
     "description": "Popular unit converter for currency, length, weight, volume, area and many specialized measurement categories.",
-    "featured": true,
+    "featured": false,
     "name": "ConvertWorld",
     "pricing": "Free",
     "url": "https://www.convertworld.com/"
@@ -586,7 +586,7 @@
   {
     "category": "Language Tools",
     "description": "Google's free translation service for text, documents, websites, images and speech across over 100 languages.",
-    "featured": true,
+    "featured": false,
     "name": "Google Translate",
     "pricing": "Free",
     "url": "https://translate.google.com/"
@@ -594,7 +594,7 @@
   {
     "category": "Education Tools",
     "description": "The world's most popular language learning platform with free gamified lessons for dozens of languages.",
-    "featured": true,
+    "featured": false,
     "name": "Duolingo",
     "pricing": "Freemium",
     "url": "https://www.duolingo.com/"
@@ -602,7 +602,7 @@
   {
     "category": "Design Tools",
     "description": "Industry-leading collaborative design platform for UI design, prototyping and design systems used by teams worldwide.",
-    "featured": true,
+    "featured": false,
     "name": "Figma",
     "pricing": "Freemium",
     "url": "https://www.figma.com/"
@@ -610,7 +610,7 @@
   {
     "category": "TikTok Tools",
     "description": "Influencer marketing platform to discover and analyze TikTok, Instagram and YouTube creators and campaign performance.",
-    "featured": true,
+    "featured": false,
     "name": "HypeAuditor",
     "pricing": "Freemium",
     "url": "https://hypeauditor.com/"
@@ -618,7 +618,7 @@
   {
     "category": "AI Chatbots",
     "description": "xAI's AI assistant with real-time knowledge from X, known for direct answers, reasoning and image generation.",
-    "featured": true,
+    "featured": false,
     "name": "Grok",
     "pricing": "Freemium",
     "url": "https://grok.com/"
@@ -626,7 +626,7 @@
   {
     "category": "AI Chatbots",
     "description": "Chinese AI chatbot known for strong reasoning and coding abilities, offering free access to powerful language models.",
-    "featured": true,
+    "featured": false,
     "name": "DeepSeek",
     "pricing": "Free",
     "url": "https://chat.deepseek.com/"
@@ -634,7 +634,7 @@
   {
     "category": "AI Chatbots",
     "description": "Microsoft's AI assistant for answers, writing, summaries and image creation, built into Windows, Edge and Office.",
-    "featured": true,
+    "featured": false,
     "name": "Microsoft Copilot",
     "pricing": "Freemium",
     "url": "https://copilot.microsoft.com/"
@@ -642,7 +642,7 @@
   {
     "category": "AI Chatbots",
     "description": "Platform to chat with many AI models and bots including GPT, Claude and Gemini in one place.",
-    "featured": true,
+    "featured": false,
     "name": "Poe",
     "pricing": "Freemium",
     "url": "https://poe.com/"
@@ -650,7 +650,7 @@
   {
     "category": "AI Media Tools",
     "description": "Leading AI video platform to generate and edit videos from text and images with professional creative tools.",
-    "featured": true,
+    "featured": false,
     "name": "Runway",
     "pricing": "Freemium",
     "url": "https://runwayml.com/"
@@ -658,7 +658,7 @@
   {
     "category": "AI Media Tools",
     "description": "AI music generator that creates full songs with vocals and lyrics from a simple text prompt.",
-    "featured": true,
+    "featured": false,
     "name": "Suno",
     "pricing": "Freemium",
     "url": "https://suno.com/"
@@ -666,7 +666,7 @@
   {
     "category": "AI Media Tools",
     "description": "AI voice platform for realistic text-to-speech, voice cloning and dubbing used by creators and publishers worldwide.",
-    "featured": true,
+    "featured": false,
     "name": "ElevenLabs",
     "pricing": "Freemium",
     "url": "https://elevenlabs.io/"
@@ -674,7 +674,7 @@
   {
     "category": "AI Tools",
     "description": "Google's AI research assistant that answers questions from your uploaded documents, notes and sources with citations.",
-    "featured": true,
+    "featured": false,
     "name": "NotebookLM",
     "pricing": "Freemium",
     "url": "https://notebooklm.google.com/"
@@ -682,7 +682,7 @@
   {
     "category": "Developer Tools",
     "description": "Complete DevOps platform for hosting code, CI/CD pipelines, issue tracking and collaborative software development.",
-    "featured": true,
+    "featured": false,
     "name": "GitLab",
     "pricing": "Freemium",
     "url": "https://gitlab.com/"
@@ -690,7 +690,7 @@
   {
     "category": "Developer Tools",
     "description": "Cloud platform to deploy and host websites and web apps with instant global delivery for frontend developers.",
-    "featured": true,
+    "featured": false,
     "name": "Vercel",
     "pricing": "Freemium",
     "url": "https://vercel.com/"
@@ -698,7 +698,7 @@
   {
     "category": "Developer Tools",
     "description": "Popular platform to build, deploy and host modern websites and web apps with serverless functions support.",
-    "featured": true,
+    "featured": false,
     "name": "Netlify",
     "pricing": "Freemium",
     "url": "https://www.netlify.com/"
@@ -706,7 +706,7 @@
   {
     "category": "Developer Tools",
     "description": "The world's largest web developer learning site with tutorials, references and a try-it-yourself code editor.",
-    "featured": true,
+    "featured": false,
     "name": "W3Schools",
     "pricing": "Freemium",
     "url": "https://www.w3schools.com/"
@@ -714,7 +714,7 @@
   {
     "category": "Developer Tools",
     "description": "Learn programming with tutorials and online compilers for Python, C, Java, JavaScript and many other languages.",
-    "featured": true,
+    "featured": false,
     "name": "Programiz",
     "pricing": "Freemium",
     "url": "https://www.programiz.com/"
@@ -722,7 +722,7 @@
   {
     "category": "Developer Tools",
     "description": "Collection of online code beautifiers, formatters, validators and converters for JSON, XML, HTML, SQL and more.",
-    "featured": true,
+    "featured": false,
     "name": "CodeBeautify",
     "pricing": "Free",
     "url": "https://codebeautify.org/"
@@ -730,7 +730,7 @@
   {
     "category": "Developer Tools",
     "description": "Simple widely used tool to encode and decode Base64 strings and files quickly in the browser.",
-    "featured": true,
+    "featured": false,
     "name": "Base64 Encode",
     "pricing": "Free",
     "url": "https://www.base64encode.org/"
@@ -738,7 +738,7 @@
   {
     "category": "Developer Tools",
     "description": "Generate random UUIDs and GUIDs online in bulk with version options for developers and testing.",
-    "featured": true,
+    "featured": false,
     "name": "UUID Generator",
     "pricing": "Free",
     "url": "https://www.uuidgenerator.net/"
@@ -746,7 +746,7 @@
   {
     "category": "Image Tools",
     "description": "AI photo editor for product photos and portraits with background removal, templates and batch editing tools.",
-    "featured": true,
+    "featured": false,
     "name": "PhotoRoom",
     "pricing": "Freemium",
     "url": "https://www.photoroom.com/"
@@ -754,7 +754,7 @@
   {
     "category": "Image Tools",
     "description": "Massively popular image hosting and sharing community for memes, GIFs, screenshots and viral visual content.",
-    "featured": true,
+    "featured": false,
     "name": "Imgur",
     "pricing": "Free",
     "url": "https://imgur.com/"
@@ -762,7 +762,7 @@
   {
     "category": "Image Tools",
     "description": "Adobe's free design app for social posts, videos, flyers and logos with templates and AI features.",
-    "featured": true,
+    "featured": false,
     "name": "Adobe Express",
     "pricing": "Freemium",
     "url": "https://www.adobe.com/express/"
@@ -770,7 +770,7 @@
   {
     "category": "Image Tools",
     "description": "Free online image compressor (OptimZilla) to shrink JPEG, PNG and GIF files with quality control preview.",
-    "featured": true,
+    "featured": false,
     "name": "ImageCompressor.com",
     "pricing": "Free",
     "url": "https://imagecompressor.com/"
@@ -778,7 +778,7 @@
   {
     "category": "Video Tools",
     "description": "Microsoft's online video editor with templates, stock media, screen recording and easy social media exports.",
-    "featured": true,
+    "featured": false,
     "name": "Clipchamp",
     "pricing": "Freemium",
     "url": "https://clipchamp.com/"
@@ -786,7 +786,7 @@
   {
     "category": "Video Tools",
     "description": "Online video maker with templates, stock footage, text animations and AI tools for marketing and social videos.",
-    "featured": true,
+    "featured": false,
     "name": "FlexClip",
     "pricing": "Freemium",
     "url": "https://www.flexclip.com/"
@@ -810,7 +810,7 @@
   {
     "category": "PDF Tools",
     "description": "Online PDF editor and converter to edit, compress, merge, split, convert and protect PDF files free.",
-    "featured": true,
+    "featured": false,
     "name": "PDF2Go",
     "pricing": "Freemium",
     "url": "https://www.pdf2go.com/"
@@ -826,7 +826,7 @@
   {
     "category": "PDF Tools",
     "description": "Free online PDF editor to fill forms, annotate, edit text and create fillable PDF documents easily.",
-    "featured": true,
+    "featured": false,
     "name": "PDFescape",
     "pricing": "Freemium",
     "url": "https://www.pdfescape.com/"
@@ -842,7 +842,7 @@
   {
     "category": "File Converters",
     "description": "Long-running free online converter for PDF, documents, images, video, audio, ebooks and archive files.",
-    "featured": true,
+    "featured": false,
     "name": "Aconvert",
     "pricing": "Free",
     "url": "https://www.aconvert.com/"
@@ -858,7 +858,7 @@
   {
     "category": "SEO & Website Tools",
     "description": "Veteran SEO software and learning hub with keyword research, link analysis, rank tracking and domain authority.",
-    "featured": true,
+    "featured": false,
     "name": "Moz",
     "pricing": "Freemium",
     "url": "https://moz.com/"
@@ -866,7 +866,7 @@
   {
     "category": "SEO & Website Tools",
     "description": "Look up the technology stack behind any website including CMS, analytics, hosting and marketing tools.",
-    "featured": true,
+    "featured": false,
     "name": "BuiltWith",
     "pricing": "Freemium",
     "url": "https://builtwith.com/"
@@ -874,7 +874,7 @@
   {
     "category": "SEO & Website Tools",
     "description": "Technology profiler that reveals what websites are built with including CMS, frameworks, analytics and ecommerce platforms.",
-    "featured": true,
+    "featured": false,
     "name": "Wappalyzer",
     "pricing": "Freemium",
     "url": "https://www.wappalyzer.com/"
@@ -906,7 +906,7 @@
   {
     "category": "Writing Tools",
     "description": "The world's largest online thesaurus for synonyms, antonyms and word definitions to improve your writing.",
-    "featured": true,
+    "featured": false,
     "name": "Thesaurus.com",
     "pricing": "Free",
     "url": "https://www.thesaurus.com/"
@@ -922,7 +922,7 @@
   {
     "category": "Network Tools",
     "description": "Check domain WHOIS records, availability, DNS information and website ownership details for any domain name.",
-    "featured": true,
+    "featured": false,
     "name": "Who.is",
     "pricing": "Free",
     "url": "https://who.is/"
@@ -930,7 +930,7 @@
   {
     "category": "Network Tools",
     "description": "Network diagnostic platform for DNS, MX, blacklist, SMTP and domain health checks used by IT professionals.",
-    "featured": true,
+    "featured": false,
     "name": "MXToolbox",
     "pricing": "Freemium",
     "url": "https://mxtoolbox.com/"
@@ -946,7 +946,7 @@
   {
     "category": "Network Tools",
     "description": "Independent internet speed test measuring real download and upload performance without ISP-influenced results bias.",
-    "featured": true,
+    "featured": false,
     "name": "TestMy.net",
     "pricing": "Free",
     "url": "https://testmy.net/"
@@ -1002,7 +1002,7 @@
   {
     "category": "Language Tools",
     "description": "Cambridge University's free online dictionary with definitions, pronunciations, translations and grammar guidance for English learners.",
-    "featured": true,
+    "featured": false,
     "name": "Cambridge Dictionary",
     "pricing": "Free",
     "url": "https://dictionary.cambridge.org/"
