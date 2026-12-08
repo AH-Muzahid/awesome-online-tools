@@ -73,19 +73,19 @@
   },
   {
     "category": "Image Tools",
-    "description": "Popular online image compressor for PNG, JPG and WebP files using smart lossy compression.",
-    "featured": false,
-    "name": "TinyPNG",
-    "pricing": "Freemium",
-    "url": "https://tinypng.com/"
-  },
-  {
-    "category": "Image Tools",
     "description": "Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads.",
     "featured": true,
     "name": "ResizeImage.dev",
     "pricing": "Free",
     "url": "https://resizeimage.dev/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Popular online image compressor for PNG, JPG and WebP files using smart lossy compression.",
+    "featured": false,
+    "name": "TinyPNG",
+    "pricing": "Freemium",
+    "url": "https://tinypng.com/"
   },
   {
     "category": "Image Tools",
@@ -106,7 +106,7 @@
   {
     "category": "Finance Tools",
     "description": "Search official unclaimed money databases in all 50 states plus DC from one page, with direct links to each state's claim portal.",
-    "featured": false,
+    "featured": true,
     "name": "System Cracker Unclaimed Money Finder",
     "pricing": "Free",
     "url": "https://sufyanstore.online/tool-unclaimed-money-finder"
@@ -470,6 +470,14 @@
     "name": "Ubersuggest",
     "pricing": "Freemium",
     "url": "https://neilpatel.com/ubersuggest/"
+  },
+  {
+    "category": "Writing Tools",
+    "description": "Build a personalized insurance claim denial appeal letter in minutes, with your details, denial reason and a ready-to-send format.",
+    "featured": true,
+    "name": "Fight Your Denial Appeal Letter Builder",
+    "pricing": "Free",
+    "url": "https://fightyourdenial.com/letter-builder"
   },
   {
     "category": "Writing Tools",
@@ -1190,14 +1198,6 @@
     "name": "TextFixer",
     "pricing": "Free",
     "url": "https://www.textfixer.com/"
-  },   
-  {
-    "category": "Writing Tools",
-    "description": "Build a personalized insurance claim denial appeal letter in minutes, with your details, denial reason and a ready-to-send format.",
-    "featured": false,
-    "name": "Fight Your Denial Appeal Letter Builder",
-    "pricing": "Free",
-    "url": "https://fightyourdenial.com/letter-builder"
   },
   {
     "category": "Network Tools",
