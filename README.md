@@ -1,8 +1,8 @@
 # Awesome Online Tools — Free Online Tools Directory
 
-A curated directory of **150+ genuinely useful free online tools** — AI tools, PDF tools, image converters, online calculators, internet speed tests, developer utilities, SEO tools, video editors, file converters and more. Every tool is free or freemium and works in your browser.
+A curated directory of **160+ genuinely useful free online tools** — AI tools, PDF tools, image converters, online calculators, internet speed tests, developer utilities, SEO tools, video editors, file converters and more. Every tool is free or freemium and works in your browser.
 
-**Categories:** AI Tools · PDF Tools · Image Tools · Video Tools · File Converters · Calculator Tools · Developer Tools · SEO & Website Tools · Network Tools · TikTok Tools · Design Tools · Writing Tools · Language Tools · Finance Tools
+**Categories:** Network Tools · TikTok Tools · Social Media Tools · Image Tools · Finance Tools · Developer Tools · PDF Tools · File Converters · Design Tools · Language Tools · Calculator Tools · AI Chatbots · AI Tools · AI Media Tools · Video Tools · SEO & Website Tools · Writing Tools · Education Tools · Color Tools · Productivity Tools
 
 **🌐 Website version (dofollow links):** https://utilzyhubtools.github.io/awesome-online-tools/
 **🆓 Add your tool:** free — see [CONTRIBUTING.md](CONTRIBUTING.md). One pull request, one entry in `_data/tools.json`, and your tool is listed in this README **and** on the website above.
@@ -35,13 +35,19 @@ A curated directory of **150+ genuinely useful free online tools** — AI tools,
 - [UtilzyHub TikTok Engagement Rate Calculator](https://utilzyhub.com/seo-tools/tiktok-engagement-rate-calculator/) ⭐ — Calculate a TikTok account's engagement rate by followers and by views, free with no signup. _Free_
 - [UtilzyHub TikTok Influencer Earnings Calculator](https://utilzyhub.com/finance-tools/tiktok-influencer-earnings-calculator/) ⭐ — Estimate a TikTok creator's earnings and brand deal rates from followers and engagement, free with no signup. _Free_
 - [Exolyt](https://exolyt.com/) — TikTok analytics platform for tracking accounts, engagement and influencer performance. _Freemium_
-- [Social Blade](https://socialblade.com/) — Social media statistics and analytics for TikTok, YouTube, Instagram and other platforms. _Freemium_
 - [HypeAuditor](https://hypeauditor.com/) ⭐ — Influencer marketing platform to discover and analyze TikTok, Instagram and YouTube creators and campaign performance. _Freemium_
+
+### Social Media Tools
+
+- [Social Blade](https://socialblade.com/) — Social media statistics and analytics for TikTok, YouTube, Instagram and other platforms. _Freemium_
+- [Buffer](https://buffer.com/) — Social media management platform to schedule posts, track performance and manage multiple accounts across networks from one simple dashboard. _Freemium_
+- [Hootsuite](https://www.hootsuite.com/) — Social media management platform for scheduling posts, monitoring conversations and measuring results across all your social networks. _Freemium_
 
 ### Image Tools
 
 - [UtilzyHub Image to WebP Converter](https://utilzyhub.com/image-tools/image-to-webp-converter/) ⭐ — Convert images to WebP format in your browser for smaller, faster-loading website images. _Free_
 - [TinyPNG](https://tinypng.com/) — Popular online image compressor for PNG, JPG and WebP files using smart lossy compression. _Freemium_
+- [ResizeImage.dev](https://resizeimage.dev/) ⭐ — Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads. _Free_
 - [Squoosh](https://squoosh.app/) — Image compression and conversion tool from Google that runs entirely in your browser. _Free_
 - [Remove.bg](https://www.remove.bg/) ⭐ — Remove the background from any image automatically in seconds using AI, with free low-resolution downloads. _Freemium_
 - [iLoveIMG](https://www.iloveimg.com/) ⭐ — Online image toolset to compress, resize, crop, convert and edit photos and images in bulk. _Freemium_
@@ -56,7 +62,6 @@ A curated directory of **150+ genuinely useful free online tools** — AI tools,
 - [ImageCompressor.com](https://imagecompressor.com/) ⭐ — Free online image compressor (OptimZilla) to shrink JPEG, PNG and GIF files with quality control preview. _Free_
 - [Pixelcut](https://www.pixelcut.ai/) — AI photo editor for product photography with background remover, upscaler and design templates for sellers. _Freemium_
 - [Let's Enhance](https://letsenhance.io/) — AI image upscaler and enhancer that increases photo resolution and quality without losing details. _Freemium_
-- [ResizeImage.dev](https://resizeimage.dev/) — Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads. _Free_
 
 ### Finance Tools
 
@@ -116,7 +121,6 @@ A curated directory of **150+ genuinely useful free online tools** — AI tools,
 
 - [Canva](https://www.canva.com/) ⭐ — Hugely popular online design platform for social media posts, presentations, logos, posters and videos with templates. _Freemium_
 - [Figma](https://www.figma.com/) ⭐ — Industry-leading collaborative design platform for UI design, prototyping and design systems used by teams worldwide. _Freemium_
-- [Coolors](https://coolors.co/) — Super popular color palette generator to create, explore and save perfect color schemes for design projects. _Freemium_
 - [Excalidraw](https://excalidraw.com/) — Virtual whiteboard for sketching hand-drawn style diagrams, wireframes and flowcharts with real-time collaboration. _Free_
 - [Font Awesome](https://fontawesome.com/) — The most popular icon library and toolkit used by millions of designers and developers on websites. _Freemium_
 - [VistaCreate](https://create.vista.com/) — Online graphic design platform with templates for social media, marketing materials, logos and video content. _Freemium_
@@ -125,7 +129,6 @@ A curated directory of **150+ genuinely useful free online tools** — AI tools,
 
 - [DeepL Translator](https://www.deepl.com/) ⭐ — AI-powered translator known for natural, accurate translations across more than 30 languages for text and documents. _Freemium_
 - [Google Translate](https://translate.google.com/) ⭐ — Google's free translation service for text, documents, websites, images and speech across over 100 languages. _Free_
-- [Duolingo](https://www.duolingo.com/) ⭐ — The world's most popular language learning platform with free gamified lessons for dozens of languages. _Freemium_
 - [Reverso](https://www.reverso.net/) — Translation and dictionary platform with contextual examples, conjugation, grammar and spelling tools for many languages. _Freemium_
 - [Linguee](https://www.linguee.com/) — Bilingual dictionary and translation search engine showing real-world sentence examples from translated texts online. _Free_
 - [Cambridge Dictionary](https://dictionary.cambridge.org/) ⭐ — Cambridge University's free online dictionary with definitions, pronunciations, translations and grammar guidance for English learners. _Free_
@@ -137,7 +140,6 @@ A curated directory of **150+ genuinely useful free online tools** — AI tools,
 - [UnitConverters.net](https://www.unitconverters.net/) ⭐ — Massively used unit conversion site for length, weight, temperature, currency and hundreds of other measurement units. _Free_
 - [RapidTables](https://www.rapidtables.com/) ⭐ — Online reference of calculators, converters and tables for math, electricity, web design and science topics. _Free_
 - [WolframAlpha](https://www.wolframalpha.com/) ⭐ — Computational knowledge engine that answers math, science, finance and factual questions with step-by-step solutions. _Freemium_
-- [Desmos](https://www.desmos.com/) ⭐ — Beautiful free graphing calculator used by millions of students and teachers to plot functions and explore math. _Free_
 - [ConvertWorld](https://www.convertworld.com/) ⭐ — Popular unit converter for currency, length, weight, volume, area and many specialized measurement categories. _Free_
 - [Symbolab](https://www.symbolab.com/) — AI math solver that solves algebra, calculus and geometry problems with clear step-by-step explanations. _Freemium_
 - [Mathway](https://www.mathway.com/) — Popular math problem solver giving instant answers and steps for algebra, calculus, trigonometry and statistics problems. _Freemium_
@@ -146,25 +148,31 @@ A curated directory of **150+ genuinely useful free online tools** — AI tools,
 - [Inch Calculator](https://www.inchcalculator.com/) — Free calculators and converters for construction, measurement, fractions, geometry and everyday math problems. _Free_
 - [Metric Conversions](https://www.metric-conversions.org/) — Convert between metric and imperial units for length, weight, temperature, volume, area and many more measurements. _Free_
 
-### AI Tools
+### AI Chatbots
 
 - [ChatGPT](https://chatgpt.com/) ⭐ — OpenAI's hugely popular AI chatbot for writing, coding, research, analysis and everyday questions in natural conversation. _Freemium_
 - [Google Gemini](https://gemini.google.com/) ⭐ — Google's AI assistant for writing, brainstorming, coding, summaries and multimodal questions with images and documents. _Freemium_
 - [Claude](https://claude.ai/) ⭐ — Anthropic's AI assistant known for thoughtful writing, coding help, document analysis and long conversations. _Freemium_
-- [Perplexity AI](https://www.perplexity.ai/) ⭐ — AI answer engine that searches the web live and answers questions with cited sources and links. _Freemium_
-- [Midjourney](https://www.midjourney.com/) ⭐ — Leading AI image generator that turns text prompts into high-quality illustrations, photos and artwork. _Paid_
-- [Leonardo AI](https://leonardo.ai/) ⭐ — AI platform for generating images, game assets, illustrations and videos from text prompts with fine control. _Freemium_
 - [Grok](https://grok.com/) ⭐ — xAI's AI assistant with real-time knowledge from X, known for direct answers, reasoning and image generation. _Freemium_
 - [DeepSeek](https://chat.deepseek.com/) ⭐ — Chinese AI chatbot known for strong reasoning and coding abilities, offering free access to powerful language models. _Free_
 - [Microsoft Copilot](https://copilot.microsoft.com/) ⭐ — Microsoft's AI assistant for answers, writing, summaries and image creation, built into Windows, Edge and Office. _Freemium_
 - [Poe](https://poe.com/) ⭐ — Platform to chat with many AI models and bots including GPT, Claude and Gemini in one place. _Freemium_
+- [Character AI](https://character.ai/) — Chat with AI characters for stories, learning, brainstorming and entertainment, used by hundreds of millions of visitors. _Freemium_
+
+### AI Tools
+
+- [Perplexity AI](https://www.perplexity.ai/) ⭐ — AI answer engine that searches the web live and answers questions with cited sources and links. _Freemium_
+- [NotebookLM](https://notebooklm.google.com/) ⭐ — Google's AI research assistant that answers questions from your uploaded documents, notes and sources with citations. _Freemium_
+- [Hugging Face](https://huggingface.co/) — The leading platform to discover, share and run open-source AI models, datasets and machine learning demos. _Freemium_
+- [Gamma](https://gamma.app/) — AI tool to create presentations, documents and websites in minutes from a simple text prompt. _Freemium_
+
+### AI Media Tools
+
+- [Midjourney](https://www.midjourney.com/) ⭐ — Leading AI image generator that turns text prompts into high-quality illustrations, photos and artwork. _Paid_
+- [Leonardo AI](https://leonardo.ai/) ⭐ — AI platform for generating images, game assets, illustrations and videos from text prompts with fine control. _Freemium_
 - [Runway](https://runwayml.com/) ⭐ — Leading AI video platform to generate and edit videos from text and images with professional creative tools. _Freemium_
 - [Suno](https://suno.com/) ⭐ — AI music generator that creates full songs with vocals and lyrics from a simple text prompt. _Freemium_
 - [ElevenLabs](https://elevenlabs.io/) ⭐ — AI voice platform for realistic text-to-speech, voice cloning and dubbing used by creators and publishers worldwide. _Freemium_
-- [NotebookLM](https://notebooklm.google.com/) ⭐ — Google's AI research assistant that answers questions from your uploaded documents, notes and sources with citations. _Freemium_
-- [Hugging Face](https://huggingface.co/) — The leading platform to discover, share and run open-source AI models, datasets and machine learning demos. _Freemium_
-- [Character AI](https://character.ai/) — Chat with AI characters for stories, learning, brainstorming and entertainment, used by hundreds of millions of visitors. _Freemium_
-- [Gamma](https://gamma.app/) — AI tool to create presentations, documents and websites in minutes from a simple text prompt. _Freemium_
 - [Ideogram](https://ideogram.ai/) — AI image generator especially strong at rendering accurate text inside posters, logos and social media graphics. _Freemium_
 
 ### Video Tools
@@ -207,6 +215,26 @@ A curated directory of **150+ genuinely useful free online tools** — AI tools,
 - [Dictionary.com](https://www.dictionary.com/) — Leading online dictionary for word meanings, pronunciation, translations, word games and daily vocabulary learning. _Free_
 - [Wordtune](https://www.wordtune.com/) — AI writing companion that rewrites, rephrases and improves your sentences while keeping your original meaning. _Freemium_
 - [TextFixer](https://www.textfixer.com/) — Collection of free online text tools including word counter, text generators, HTML tools and converters. _Free_
+
+### Education Tools
+
+- [Desmos](https://www.desmos.com/) ⭐ — Beautiful free graphing calculator used by millions of students and teachers to plot functions and explore math. _Free_
+- [Duolingo](https://www.duolingo.com/) ⭐ — The world's most popular language learning platform with free gamified lessons for dozens of languages. _Freemium_
+- [Khan Academy](https://www.khanacademy.org/) — Free learning platform with courses, lessons and practice exercises in math, science, computing, humanities and more for all ages. _Free_
+- [Quizlet](https://quizlet.com/) — Study platform with flashcards, practice tests and learning games created by students and teachers for almost any subject. _Freemium_
+
+### Color Tools
+
+- [Coolors](https://coolors.co/) — Super popular color palette generator to create, explore and save perfect color schemes for design projects. _Freemium_
+- [Paletton](https://paletton.com/) — Color scheme designer to create harmonious color palettes using color theory rules, with live previews and export options. _Free_
+- [Adobe Color](https://color.adobe.com/) — Adobe's color wheel tool to create, explore and save color palettes and themes, with extraction from uploaded images. _Free_
+
+### Productivity Tools
+
+- [Notion](https://www.notion.com/) — All-in-one workspace for notes, documents, wikis, projects and tasks used by teams and individuals to organize their work. _Freemium_
+- [Todoist](https://todoist.com/) — Popular task manager and to-do list app for organizing tasks, projects and reminders across all your devices. _Freemium_
+- [Zapier](https://zapier.com/) — Automation platform that connects thousands of apps and moves information between them with automated workflows called Zaps. _Freemium_
+- [Calendly](https://calendly.com/) — Scheduling platform that lets people book meetings with you based on your real-time availability, without back-and-forth emails. _Freemium_
 <!-- TOOLS-END -->
 
 ## Categories planned
