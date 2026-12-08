@@ -1096,6 +1096,14 @@
     "featured": false
   },
   {
+    "name": "ResizeImage.dev",
+    "url": "https://resizeimage.dev/",
+    "description": "Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Descript",
     "url": "https://www.descript.com/",
     "description": "Audio and video editor that works like a document, with transcription, screen recording and AI voice tools.",
