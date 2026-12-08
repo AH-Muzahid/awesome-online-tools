@@ -66,6 +66,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 ### Finance Tools
 
 - [UtilzyHub GST Calculator](https://utilzyhub.com/finance-tools/gst-calculator/) ⭐ — Calculate GST in India with automatic CGST, SGST and IGST split for any amount and rate. _Free_
+- [System Cracker Unclaimed Money Finder](https://sufyanstore.online/tool-unclaimed-money-finder) — Search official unclaimed money databases in all 50 states plus DC from one page, with direct links to each state's claim portal. _Free_
 
 ### Developer Tools
 
