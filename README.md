@@ -42,6 +42,7 @@ A curated directory of **150+ genuinely useful free online tools** — AI tools,
 
 - [UtilzyHub Image to WebP Converter](https://utilzyhub.com/image-tools/image-to-webp-converter/) ⭐ — Convert images to WebP format in your browser for smaller, faster-loading website images. _Free_
 - [TinyPNG](https://tinypng.com/) — Popular online image compressor for PNG, JPG and WebP files using smart lossy compression. _Freemium_
+- [ResizeImage.dev](https://resizeimage.dev/) ⭐ — Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads. _Free_
 - [Squoosh](https://squoosh.app/) — Image compression and conversion tool from Google that runs entirely in your browser. _Free_
 - [Remove.bg](https://www.remove.bg/) ⭐ — Remove the background from any image automatically in seconds using AI, with free low-resolution downloads. _Freemium_
 - [iLoveIMG](https://www.iloveimg.com/) ⭐ — Online image toolset to compress, resize, crop, convert and edit photos and images in bulk. _Freemium_
@@ -56,7 +57,6 @@ A curated directory of **150+ genuinely useful free online tools** — AI tools,
 - [ImageCompressor.com](https://imagecompressor.com/) ⭐ — Free online image compressor (OptimZilla) to shrink JPEG, PNG and GIF files with quality control preview. _Free_
 - [Pixelcut](https://www.pixelcut.ai/) — AI photo editor for product photography with background remover, upscaler and design templates for sellers. _Freemium_
 - [Let's Enhance](https://letsenhance.io/) — AI image upscaler and enhancer that increases photo resolution and quality without losing details. _Freemium_
-- [ResizeImage.dev](https://resizeimage.dev/) — Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads. _Free_
 
 ### Finance Tools
 
