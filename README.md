@@ -1,8 +1,8 @@
 # Awesome Online Tools — Free Online Tools Directory
 
-A curated directory of **150+ genuinely useful free online tools** — AI tools, PDF tools, image converters, online calculators, internet speed tests, developer utilities, SEO tools, video editors, file converters and more. Every tool is free or freemium and works in your browser.
+A curated directory of **160+ genuinely useful free online tools** — AI tools, PDF tools, image converters, online calculators, internet speed tests, developer utilities, SEO tools, video editors, file converters and more. Every tool is free or freemium and works in your browser.
 
-**Categories:** AI Tools · PDF Tools · Image Tools · Video Tools · File Converters · Calculator Tools · Developer Tools · SEO & Website Tools · Network Tools · TikTok Tools · Design Tools · Writing Tools · Language Tools · Finance Tools
+**Categories:** Network Tools · TikTok Tools · Social Media Tools · Image Tools · Finance Tools · Developer Tools · PDF Tools · File Converters · Design Tools · Language Tools · Calculator Tools · AI Chatbots · AI Tools · AI Media Tools · Video Tools · SEO & Website Tools · Writing Tools · Education Tools · Color Tools · Productivity Tools
 
 **🌐 Website version (dofollow links):** https://utilzyhubtools.github.io/awesome-online-tools/
 **🆓 Add your tool:** free — see [CONTRIBUTING.md](CONTRIBUTING.md). One pull request, one entry in `_data/tools.json`, and your tool is listed in this README **and** on the website above.
