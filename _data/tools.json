@@ -1182,6 +1182,14 @@
     "name": "TextFixer",
     "pricing": "Free",
     "url": "https://www.textfixer.com/"
+  },   
+  {
+    "category": "Writing Tools",
+    "description": "Build a personalized insurance claim denial appeal letter in minutes, with your details, denial reason and a ready-to-send format.",
+    "featured": false,
+    "name": "Fight Your Denial Appeal Letter Builder",
+    "pricing": "Free",
+    "url": "https://fightyourdenial.com/letter-builder"
   },
   {
     "category": "Network Tools",
