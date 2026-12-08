@@ -1080,6 +1080,14 @@
     "url": "https://swagger.io/"
   },
   {
+    "category": "Developer Tools",
+    "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
+    "featured": false,
+    "name": "BestJSON",
+    "pricing": "Free",
+    "url": "https://bestjson.com/"
+  },
+  {
     "category": "Design Tools",
     "description": "Virtual whiteboard for sketching hand-drawn style diagrams, wireframes and flowcharts with real-time collaboration.",
     "featured": false,
