@@ -46,8 +46,8 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 ### Image Tools
 
 - [UtilzyHub Image to WebP Converter](https://utilzyhub.com/image-tools/image-to-webp-converter/) ⭐ — Convert images to WebP format in your browser for smaller, faster-loading website images. _Free_
-- [TinyPNG](https://tinypng.com/) — Popular online image compressor for PNG, JPG and WebP files using smart lossy compression. _Freemium_
 - [ResizeImage.dev](https://resizeimage.dev/) ⭐ — Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads. _Free_
+- [TinyPNG](https://tinypng.com/) — Popular online image compressor for PNG, JPG and WebP files using smart lossy compression. _Freemium_
 - [Squoosh](https://squoosh.app/) — Image compression and conversion tool from Google that runs entirely in your browser. _Free_
 - [Remove.bg](https://www.remove.bg/) ⭐ — Remove the background from any image automatically in seconds using AI, with free low-resolution downloads. _Freemium_
 - [iLoveIMG](https://www.iloveimg.com/) ⭐ — Online image toolset to compress, resize, crop, convert and edit photos and images in bulk. _Freemium_
@@ -66,7 +66,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 ### Finance Tools
 
 - [UtilzyHub GST Calculator](https://utilzyhub.com/finance-tools/gst-calculator/) ⭐ — Calculate GST in India with automatic CGST, SGST and IGST split for any amount and rate. _Free_
-- [System Cracker Unclaimed Money Finder](https://sufyanstore.online/tool-unclaimed-money-finder) — Search official unclaimed money databases in all 50 states plus DC from one page, with direct links to each state's claim portal. _Free_
+- [System Cracker Unclaimed Money Finder](https://sufyanstore.online/tool-unclaimed-money-finder) ⭐ — Search official unclaimed money databases in all 50 states plus DC from one page, with direct links to each state's claim portal. _Free_
 
 ### Developer Tools
 
@@ -208,6 +208,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 
 ### Writing Tools
 
+- [Fight Your Denial Appeal Letter Builder](https://fightyourdenial.com/letter-builder) ⭐ — Build a personalized insurance claim denial appeal letter in minutes, with your details, denial reason and a ready-to-send format. _Free_
 - [Grammarly](https://www.grammarly.com/) ⭐ — Widely used AI writing assistant that checks grammar, spelling, tone and clarity across apps and websites. _Freemium_
 - [QuillBot](https://quillbot.com/) ⭐ — AI paraphrasing and writing platform with grammar checker, summarizer, plagiarism checker and citation generator tools. _Freemium_
 - [WordCounter](https://wordcounter.net/) ⭐ — Simple popular tool to count words, characters and sentences and analyze readability of any text instantly. _Free_
@@ -216,7 +217,6 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [Dictionary.com](https://www.dictionary.com/) — Leading online dictionary for word meanings, pronunciation, translations, word games and daily vocabulary learning. _Free_
 - [Wordtune](https://www.wordtune.com/) — AI writing companion that rewrites, rephrases and improves your sentences while keeping your original meaning. _Freemium_
 - [TextFixer](https://www.textfixer.com/) — Collection of free online text tools including word counter, text generators, HTML tools and converters. _Free_
-- [Fight Your Denial Appeal Letter Builder](https://fightyourdenial.com/letter-builder) — Build a personalized insurance claim denial appeal letter in minutes, with your details, denial reason and a ready-to-send format. _Free_
 
 ### Education Tools
 
