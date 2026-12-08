@@ -215,6 +215,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [Dictionary.com](https://www.dictionary.com/) — Leading online dictionary for word meanings, pronunciation, translations, word games and daily vocabulary learning. _Free_
 - [Wordtune](https://www.wordtune.com/) — AI writing companion that rewrites, rephrases and improves your sentences while keeping your original meaning. _Freemium_
 - [TextFixer](https://www.textfixer.com/) — Collection of free online text tools including word counter, text generators, HTML tools and converters. _Free_
+- [Fight Your Denial Appeal Letter Builder](https://fightyourdenial.com/letter-builder) — Build a personalized insurance claim denial appeal letter in minutes, with your details, denial reason and a ready-to-send format. _Free_
 
 ### Education Tools
 
