@@ -56,6 +56,7 @@ A curated directory of **150+ genuinely useful free online tools** — AI tools,
 - [ImageCompressor.com](https://imagecompressor.com/) ⭐ — Free online image compressor (OptimZilla) to shrink JPEG, PNG and GIF files with quality control preview. _Free_
 - [Pixelcut](https://www.pixelcut.ai/) — AI photo editor for product photography with background remover, upscaler and design templates for sellers. _Freemium_
 - [Let's Enhance](https://letsenhance.io/) — AI image upscaler and enhancer that increases photo resolution and quality without losing details. _Freemium_
+- [ResizeImage.dev](https://resizeimage.dev/) — Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads. _Free_
 
 ### Finance Tools
 
