@@ -40,12 +40,12 @@
     "url": "https://utilzyhub.com/seo-tools/tiktok-engagement-rate-calculator/"
   },
   {
-    "name": "UtilzyHub TikTok Influencer Earnings Calculator",
-    "url": "https://utilzyhub.com/finance-tools/tiktok-influencer-earnings-calculator/",
-    "description": "Estimate a TikTok creator's earnings and brand deal rates from followers and engagement, free with no signup.",
     "category": "TikTok Tools",
+    "description": "Estimate a TikTok creator's earnings and brand deal rates from followers and engagement, free with no signup.",
+    "featured": true,
+    "name": "UtilzyHub TikTok Influencer Earnings Calculator",
     "pricing": "Free",
-    "featured": true
+    "url": "https://utilzyhub.com/finance-tools/tiktok-influencer-earnings-calculator/"
   },
   {
     "category": "TikTok Tools",
@@ -81,6 +81,14 @@
   },
   {
     "category": "Image Tools",
+    "description": "Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads.",
+    "featured": true,
+    "name": "ResizeImage.dev",
+    "pricing": "Free",
+    "url": "https://resizeimage.dev/"
+  },
+  {
+    "category": "Image Tools",
     "description": "Image compression and conversion tool from Google that runs entirely in your browser.",
     "featured": false,
     "name": "Squoosh",
@@ -112,1099 +120,1091 @@
     "url": "https://jsonlint.com/"
   },
   {
-    "name": "iLovePDF",
-    "url": "https://www.ilovepdf.com/",
+    "category": "PDF Tools",
     "description": "Online PDF toolset to merge, split, compress, convert and sign PDF files, used by hundreds of millions monthly.",
-    "category": "PDF Tools",
+    "featured": true,
+    "name": "iLovePDF",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.ilovepdf.com/"
   },
   {
-    "name": "Smallpdf",
-    "url": "https://smallpdf.com/",
+    "category": "PDF Tools",
     "description": "Popular online PDF platform to compress, convert, merge, split, edit and sign PDF documents in the browser.",
-    "category": "PDF Tools",
+    "featured": true,
+    "name": "Smallpdf",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://smallpdf.com/"
   },
   {
-    "name": "Remove.bg",
-    "url": "https://www.remove.bg/",
+    "category": "Image Tools",
     "description": "Remove the background from any image automatically in seconds using AI, with free low-resolution downloads.",
-    "category": "Image Tools",
+    "featured": true,
+    "name": "Remove.bg",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.remove.bg/"
   },
   {
-    "name": "iLoveIMG",
-    "url": "https://www.iloveimg.com/",
+    "category": "Image Tools",
     "description": "Online image toolset to compress, resize, crop, convert and edit photos and images in bulk.",
-    "category": "Image Tools",
+    "featured": true,
+    "name": "iLoveIMG",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.iloveimg.com/"
   },
   {
-    "name": "Photopea",
-    "url": "https://www.photopea.com/",
+    "category": "Image Tools",
     "description": "Advanced online photo editor that opens PSD, AI, XD and RAW files and runs entirely in the browser.",
-    "category": "Image Tools",
+    "featured": true,
+    "name": "Photopea",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.photopea.com/"
   },
   {
-    "name": "Convertio",
-    "url": "https://convertio.co/",
+    "category": "File Converters",
     "description": "Online file converter supporting over 300 formats across documents, images, audio, video, ebooks and archives.",
-    "category": "File Converters",
+    "featured": true,
+    "name": "Convertio",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://convertio.co/"
   },
   {
-    "name": "CloudConvert",
-    "url": "https://cloudconvert.com/",
+    "category": "File Converters",
     "description": "Online converter for more than 200 file formats including documents, images, video, audio, ebooks and spreadsheets.",
-    "category": "File Converters",
+    "featured": true,
+    "name": "CloudConvert",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://cloudconvert.com/"
   },
   {
-    "name": "Canva",
-    "url": "https://www.canva.com/",
+    "category": "Design Tools",
     "description": "Hugely popular online design platform for social media posts, presentations, logos, posters and videos with templates.",
-    "category": "Design Tools",
+    "featured": true,
+    "name": "Canva",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.canva.com/"
   },
   {
-    "name": "DeepL Translator",
-    "url": "https://www.deepl.com/",
+    "category": "Language Tools",
     "description": "AI-powered translator known for natural, accurate translations across more than 30 languages for text and documents.",
-    "category": "Language Tools",
+    "featured": true,
+    "name": "DeepL Translator",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.deepl.com/"
   },
   {
-    "name": "Calculator.net",
-    "url": "https://www.calculator.net/",
+    "category": "Calculator Tools",
     "description": "Large collection of free online calculators for finance, math, health, unit conversions and everyday calculations.",
-    "category": "Calculator Tools",
+    "featured": true,
+    "name": "Calculator.net",
     "pricing": "Free",
-    "featured": true
+    "url": "https://www.calculator.net/"
   },
   {
-    "name": "ChatGPT",
-    "url": "https://chatgpt.com/",
+    "category": "AI Tools",
     "description": "OpenAI's hugely popular AI chatbot for writing, coding, research, analysis and everyday questions in natural conversation.",
-    "category": "AI Tools",
+    "featured": true,
+    "name": "ChatGPT",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://chatgpt.com/"
   },
   {
-    "name": "Google Gemini",
-    "url": "https://gemini.google.com/",
+    "category": "AI Tools",
     "description": "Google's AI assistant for writing, brainstorming, coding, summaries and multimodal questions with images and documents.",
-    "category": "AI Tools",
+    "featured": true,
+    "name": "Google Gemini",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://gemini.google.com/"
   },
   {
-    "name": "Claude",
-    "url": "https://claude.ai/",
+    "category": "AI Tools",
     "description": "Anthropic's AI assistant known for thoughtful writing, coding help, document analysis and long conversations.",
-    "category": "AI Tools",
+    "featured": true,
+    "name": "Claude",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://claude.ai/"
   },
   {
-    "name": "Perplexity AI",
-    "url": "https://www.perplexity.ai/",
+    "category": "AI Tools",
     "description": "AI answer engine that searches the web live and answers questions with cited sources and links.",
-    "category": "AI Tools",
+    "featured": true,
+    "name": "Perplexity AI",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.perplexity.ai/"
   },
   {
-    "name": "Midjourney",
-    "url": "https://www.midjourney.com/",
+    "category": "AI Tools",
     "description": "Leading AI image generator that turns text prompts into high-quality illustrations, photos and artwork.",
-    "category": "AI Tools",
+    "featured": true,
+    "name": "Midjourney",
     "pricing": "Paid",
-    "featured": true
+    "url": "https://www.midjourney.com/"
   },
   {
-    "name": "Leonardo AI",
-    "url": "https://leonardo.ai/",
+    "category": "AI Tools",
     "description": "AI platform for generating images, game assets, illustrations and videos from text prompts with fine control.",
-    "category": "AI Tools",
+    "featured": true,
+    "name": "Leonardo AI",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://leonardo.ai/"
   },
   {
-    "name": "Postman",
-    "url": "https://www.postman.com/",
+    "category": "Developer Tools",
     "description": "The most widely used API platform for building, testing, debugging and documenting APIs collaboratively.",
-    "category": "Developer Tools",
+    "featured": false,
+    "name": "Postman",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://www.postman.com/"
   },
   {
-    "name": "Replit",
-    "url": "https://replit.com/",
+    "category": "Developer Tools",
     "description": "Browser-based coding platform to write, run and deploy code in dozens of languages with AI assistance.",
-    "category": "Developer Tools",
+    "featured": false,
+    "name": "Replit",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://replit.com/"
   },
   {
-    "name": "CodePen",
-    "url": "https://codepen.io/",
+    "category": "Developer Tools",
     "description": "Online code editor and community for front-end developers to build, test and share HTML, CSS and JavaScript.",
-    "category": "Developer Tools",
+    "featured": true,
+    "name": "CodePen",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://codepen.io/"
   },
   {
-    "name": "JSFiddle",
-    "url": "https://jsfiddle.net/",
+    "category": "Developer Tools",
     "description": "Online playground for testing and sharing HTML, CSS and JavaScript snippets with live preview.",
-    "category": "Developer Tools",
+    "featured": false,
+    "name": "JSFiddle",
     "pricing": "Free",
-    "featured": false
+    "url": "https://jsfiddle.net/"
   },
   {
-    "name": "Regex101",
-    "url": "https://regex101.com/",
+    "category": "Developer Tools",
     "description": "Popular online regular expression tester and debugger with explanations, reference and community patterns library.",
-    "category": "Developer Tools",
+    "featured": true,
+    "name": "Regex101",
     "pricing": "Free",
-    "featured": true
+    "url": "https://regex101.com/"
   },
   {
-    "name": "Diffchecker",
-    "url": "https://www.diffchecker.com/",
+    "category": "Developer Tools",
     "description": "Compare two texts, files or code versions online and instantly highlight every difference between them.",
-    "category": "Developer Tools",
+    "featured": true,
+    "name": "Diffchecker",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.diffchecker.com/"
   },
   {
-    "name": "JSONFormatter.org",
-    "url": "https://jsonformatter.org/",
+    "category": "Developer Tools",
     "description": "Widely used online JSON formatter, validator and beautifier with tree view, minify and error highlighting.",
-    "category": "Developer Tools",
+    "featured": true,
+    "name": "JSONFormatter.org",
     "pricing": "Free",
-    "featured": true
+    "url": "https://jsonformatter.org/"
   },
   {
-    "name": "Pixlr",
-    "url": "https://pixlr.com/",
+    "category": "Image Tools",
     "description": "Browser photo editor with layers, effects and AI tools for quick professional-quality image editing online.",
-    "category": "Image Tools",
+    "featured": true,
+    "name": "Pixlr",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://pixlr.com/"
   },
   {
-    "name": "Picsart",
-    "url": "https://picsart.com/",
+    "category": "Image Tools",
     "description": "Popular online photo and video editor with filters, stickers, AI tools and design templates for creators.",
-    "category": "Image Tools",
+    "featured": true,
+    "name": "Picsart",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://picsart.com/"
   },
   {
-    "name": "Fotor",
-    "url": "https://www.fotor.com/",
+    "category": "Image Tools",
     "description": "Online photo editor and design maker for collages, posters, social posts and AI image enhancement.",
-    "category": "Image Tools",
+    "featured": true,
+    "name": "Fotor",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.fotor.com/"
   },
   {
-    "name": "BeFunky",
-    "url": "https://www.befunky.com/",
+    "category": "Image Tools",
     "description": "Easy online photo editor, collage maker and graphic designer with effects, touch-up and artsy filters.",
-    "category": "Image Tools",
+    "featured": true,
+    "name": "BeFunky",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.befunky.com/"
   },
   {
-    "name": "VEED",
-    "url": "https://www.veed.io/",
+    "category": "Video Tools",
     "description": "Online video editor with subtitles, transcription, screen recording and AI tools for creators and teams.",
-    "category": "Video Tools",
+    "featured": true,
+    "name": "VEED",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.veed.io/"
   },
   {
-    "name": "Kapwing",
-    "url": "https://www.kapwing.com/",
+    "category": "Video Tools",
     "description": "Collaborative online video editor for memes, subtitles, resizing and social media content creation.",
-    "category": "Video Tools",
+    "featured": true,
+    "name": "Kapwing",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.kapwing.com/"
   },
   {
-    "name": "Streamable",
-    "url": "https://streamable.com/",
+    "category": "Video Tools",
     "description": "Simple free platform to upload, trim, edit and share short video clips online in seconds.",
-    "category": "Video Tools",
+    "featured": true,
+    "name": "Streamable",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://streamable.com/"
   },
   {
-    "name": "Adobe Acrobat Online",
-    "url": "https://www.adobe.com/acrobat/online.html",
+    "category": "PDF Tools",
     "description": "Adobe's official online PDF tools to convert, compress, merge, split, sign and edit PDF files.",
-    "category": "PDF Tools",
+    "featured": true,
+    "name": "Adobe Acrobat Online",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.adobe.com/acrobat/online.html"
   },
   {
-    "name": "Sejda PDF",
-    "url": "https://www.sejda.com/",
+    "category": "PDF Tools",
     "description": "Online PDF editor and toolset to edit, convert, merge, split, compress and sign documents easily.",
-    "category": "PDF Tools",
+    "featured": true,
+    "name": "Sejda PDF",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.sejda.com/"
   },
   {
-    "name": "PDF24 Tools",
-    "url": "https://tools.pdf24.org/",
+    "category": "PDF Tools",
     "description": "Completely free online PDF toolbox to merge, compress, convert, edit and protect PDF files without limits.",
-    "category": "PDF Tools",
+    "featured": true,
+    "name": "PDF24 Tools",
     "pricing": "Free",
-    "featured": true
+    "url": "https://tools.pdf24.org/"
   },
   {
-    "name": "Soda PDF",
-    "url": "https://www.sodapdf.com/",
+    "category": "PDF Tools",
     "description": "Online PDF platform to convert, edit, merge, compress, split and e-sign PDF documents from anywhere.",
-    "category": "PDF Tools",
+    "featured": true,
+    "name": "Soda PDF",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.sodapdf.com/"
   },
   {
-    "name": "FreeConvert",
-    "url": "https://www.freeconvert.com/",
+    "category": "File Converters",
     "description": "Online file converter for video, audio, images, documents and ebooks used by tens of millions monthly.",
-    "category": "File Converters",
+    "featured": true,
+    "name": "FreeConvert",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.freeconvert.com/"
   },
   {
-    "name": "Zamzar",
-    "url": "https://www.zamzar.com/",
+    "category": "File Converters",
     "description": "Long-running online conversion service supporting over 1,200 file formats for documents, images, audio and video.",
-    "category": "File Converters",
+    "featured": true,
+    "name": "Zamzar",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.zamzar.com/"
   },
   {
-    "name": "Online-Convert",
-    "url": "https://www.online-convert.com/",
+    "category": "File Converters",
     "description": "Free online converter for media files, documents, ebooks and archives with detailed output settings control.",
-    "category": "File Converters",
+    "featured": true,
+    "name": "Online-Convert",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.online-convert.com/"
   },
   {
-    "name": "Ahrefs",
-    "url": "https://ahrefs.com/",
+    "category": "SEO & Website Tools",
     "description": "Leading SEO platform with backlink analysis, keyword research, site audits and free webmaster tools.",
-    "category": "SEO & Website Tools",
+    "featured": true,
+    "name": "Ahrefs",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://ahrefs.com/"
   },
   {
-    "name": "Semrush",
-    "url": "https://www.semrush.com/",
+    "category": "SEO & Website Tools",
     "description": "All-in-one digital marketing platform for SEO, keyword research, competitor analysis and content marketing.",
-    "category": "SEO & Website Tools",
+    "featured": true,
+    "name": "Semrush",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.semrush.com/"
   },
   {
-    "name": "Similarweb",
-    "url": "https://www.similarweb.com/",
+    "category": "SEO & Website Tools",
     "description": "Website traffic analytics platform to check any site's visits, sources, ranking and audience insights.",
-    "category": "SEO & Website Tools",
+    "featured": true,
+    "name": "Similarweb",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.similarweb.com/"
   },
   {
-    "name": "GTmetrix",
-    "url": "https://gtmetrix.com/",
+    "category": "SEO & Website Tools",
     "description": "Analyze website loading speed with performance scores, waterfall charts and detailed optimization recommendations.",
-    "category": "SEO & Website Tools",
+    "featured": true,
+    "name": "GTmetrix",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://gtmetrix.com/"
   },
   {
-    "name": "PageSpeed Insights",
-    "url": "https://pagespeed.web.dev/",
+    "category": "SEO & Website Tools",
     "description": "Google's free tool measuring page performance and Core Web Vitals with specific suggestions to fix issues.",
-    "category": "SEO & Website Tools",
+    "featured": true,
+    "name": "PageSpeed Insights",
     "pricing": "Free",
-    "featured": true
+    "url": "https://pagespeed.web.dev/"
   },
   {
-    "name": "Ubersuggest",
-    "url": "https://neilpatel.com/ubersuggest/",
+    "category": "SEO & Website Tools",
     "description": "SEO tool by Neil Patel for keyword ideas, content suggestions, site audits and competitor traffic analysis.",
-    "category": "SEO & Website Tools",
+    "featured": true,
+    "name": "Ubersuggest",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://neilpatel.com/ubersuggest/"
   },
   {
-    "name": "Grammarly",
-    "url": "https://www.grammarly.com/",
+    "category": "Writing Tools",
     "description": "Widely used AI writing assistant that checks grammar, spelling, tone and clarity across apps and websites.",
-    "category": "Writing Tools",
+    "featured": true,
+    "name": "Grammarly",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.grammarly.com/"
   },
   {
-    "name": "QuillBot",
-    "url": "https://quillbot.com/",
+    "category": "Writing Tools",
     "description": "AI paraphrasing and writing platform with grammar checker, summarizer, plagiarism checker and citation generator tools.",
-    "category": "Writing Tools",
+    "featured": true,
+    "name": "QuillBot",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://quillbot.com/"
   },
   {
-    "name": "WordCounter",
-    "url": "https://wordcounter.net/",
+    "category": "Writing Tools",
     "description": "Simple popular tool to count words, characters and sentences and analyze readability of any text instantly.",
-    "category": "Writing Tools",
+    "featured": true,
+    "name": "WordCounter",
     "pricing": "Free",
-    "featured": true
+    "url": "https://wordcounter.net/"
   },
   {
-    "name": "Hemingway Editor",
-    "url": "https://hemingwayapp.com/",
+    "category": "Writing Tools",
     "description": "Writing editor that highlights complex sentences and passive voice to make your writing bold and clear.",
-    "category": "Writing Tools",
+    "featured": true,
+    "name": "Hemingway Editor",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://hemingwayapp.com/"
   },
   {
-    "name": "WhatIsMyIP.com",
-    "url": "https://www.whatismyip.com/",
+    "category": "Network Tools",
     "description": "Long-running site to check your public IP address, location, ISP and run network diagnostic tools.",
-    "category": "Network Tools",
+    "featured": true,
+    "name": "WhatIsMyIP.com",
     "pricing": "Free",
-    "featured": true
+    "url": "https://www.whatismyip.com/"
   },
   {
-    "name": "Downdetector",
-    "url": "https://downdetector.com/",
+    "category": "Network Tools",
     "description": "Real-time outage tracker showing whether popular websites, apps and services are down for other users.",
-    "category": "Network Tools",
+    "featured": true,
+    "name": "Downdetector",
     "pricing": "Free",
-    "featured": true
+    "url": "https://downdetector.com/"
   },
   {
-    "name": "DNS Checker",
-    "url": "https://dnschecker.org/",
+    "category": "Network Tools",
     "description": "Check DNS propagation worldwide and look up DNS records, IP addresses and server information instantly.",
-    "category": "Network Tools",
+    "featured": true,
+    "name": "DNS Checker",
     "pricing": "Free",
-    "featured": true
+    "url": "https://dnschecker.org/"
   },
   {
-    "name": "Omni Calculator",
-    "url": "https://www.omnicalculator.com/",
+    "category": "Calculator Tools",
     "description": "Huge collection of over 3,000 free calculators covering finance, physics, math, health, construction and everyday problems.",
-    "category": "Calculator Tools",
+    "featured": true,
+    "name": "Omni Calculator",
     "pricing": "Free",
-    "featured": true
+    "url": "https://www.omnicalculator.com/"
   },
   {
-    "name": "UnitConverters.net",
-    "url": "https://www.unitconverters.net/",
+    "category": "Calculator Tools",
     "description": "Massively used unit conversion site for length, weight, temperature, currency and hundreds of other measurement units.",
-    "category": "Calculator Tools",
+    "featured": true,
+    "name": "UnitConverters.net",
     "pricing": "Free",
-    "featured": true
+    "url": "https://www.unitconverters.net/"
   },
   {
-    "name": "RapidTables",
-    "url": "https://www.rapidtables.com/",
+    "category": "Calculator Tools",
     "description": "Online reference of calculators, converters and tables for math, electricity, web design and science topics.",
-    "category": "Calculator Tools",
+    "featured": true,
+    "name": "RapidTables",
     "pricing": "Free",
-    "featured": true
+    "url": "https://www.rapidtables.com/"
   },
   {
-    "name": "WolframAlpha",
-    "url": "https://www.wolframalpha.com/",
+    "category": "Calculator Tools",
     "description": "Computational knowledge engine that answers math, science, finance and factual questions with step-by-step solutions.",
-    "category": "Calculator Tools",
+    "featured": true,
+    "name": "WolframAlpha",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.wolframalpha.com/"
   },
   {
-    "name": "Desmos",
-    "url": "https://www.desmos.com/",
+    "category": "Calculator Tools",
     "description": "Beautiful free graphing calculator used by millions of students and teachers to plot functions and explore math.",
-    "category": "Calculator Tools",
+    "featured": true,
+    "name": "Desmos",
     "pricing": "Free",
-    "featured": true
+    "url": "https://www.desmos.com/"
   },
   {
-    "name": "ConvertWorld",
-    "url": "https://www.convertworld.com/",
+    "category": "Calculator Tools",
     "description": "Popular unit converter for currency, length, weight, volume, area and many specialized measurement categories.",
-    "category": "Calculator Tools",
+    "featured": true,
+    "name": "ConvertWorld",
     "pricing": "Free",
-    "featured": true
+    "url": "https://www.convertworld.com/"
   },
   {
-    "name": "Google Translate",
-    "url": "https://translate.google.com/",
+    "category": "Language Tools",
     "description": "Google's free translation service for text, documents, websites, images and speech across over 100 languages.",
-    "category": "Language Tools",
+    "featured": true,
+    "name": "Google Translate",
     "pricing": "Free",
-    "featured": true
+    "url": "https://translate.google.com/"
   },
   {
-    "name": "Duolingo",
-    "url": "https://www.duolingo.com/",
+    "category": "Language Tools",
     "description": "The world's most popular language learning platform with free gamified lessons for dozens of languages.",
-    "category": "Language Tools",
+    "featured": true,
+    "name": "Duolingo",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.duolingo.com/"
   },
   {
-    "name": "Figma",
-    "url": "https://www.figma.com/",
+    "category": "Design Tools",
     "description": "Industry-leading collaborative design platform for UI design, prototyping and design systems used by teams worldwide.",
-    "category": "Design Tools",
+    "featured": true,
+    "name": "Figma",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.figma.com/"
   },
   {
-    "name": "HypeAuditor",
-    "url": "https://hypeauditor.com/",
-    "description": "Influencer marketing platform to discover and analyze TikTok, Instagram and YouTube creators and campaign performance.",
     "category": "TikTok Tools",
+    "description": "Influencer marketing platform to discover and analyze TikTok, Instagram and YouTube creators and campaign performance.",
+    "featured": true,
+    "name": "HypeAuditor",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://hypeauditor.com/"
   },
   {
-    "name": "Grok",
-    "url": "https://grok.com/",
+    "category": "AI Tools",
     "description": "xAI's AI assistant with real-time knowledge from X, known for direct answers, reasoning and image generation.",
-    "category": "AI Tools",
+    "featured": true,
+    "name": "Grok",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://grok.com/"
   },
   {
-    "name": "DeepSeek",
-    "url": "https://chat.deepseek.com/",
+    "category": "AI Tools",
     "description": "Chinese AI chatbot known for strong reasoning and coding abilities, offering free access to powerful language models.",
-    "category": "AI Tools",
+    "featured": true,
+    "name": "DeepSeek",
     "pricing": "Free",
-    "featured": true
+    "url": "https://chat.deepseek.com/"
   },
   {
-    "name": "Microsoft Copilot",
-    "url": "https://copilot.microsoft.com/",
+    "category": "AI Tools",
     "description": "Microsoft's AI assistant for answers, writing, summaries and image creation, built into Windows, Edge and Office.",
-    "category": "AI Tools",
+    "featured": true,
+    "name": "Microsoft Copilot",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://copilot.microsoft.com/"
   },
   {
-    "name": "Poe",
-    "url": "https://poe.com/",
+    "category": "AI Tools",
     "description": "Platform to chat with many AI models and bots including GPT, Claude and Gemini in one place.",
-    "category": "AI Tools",
+    "featured": true,
+    "name": "Poe",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://poe.com/"
   },
   {
-    "name": "Runway",
-    "url": "https://runwayml.com/",
+    "category": "AI Tools",
     "description": "Leading AI video platform to generate and edit videos from text and images with professional creative tools.",
-    "category": "AI Tools",
+    "featured": true,
+    "name": "Runway",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://runwayml.com/"
   },
   {
-    "name": "Suno",
-    "url": "https://suno.com/",
+    "category": "AI Tools",
     "description": "AI music generator that creates full songs with vocals and lyrics from a simple text prompt.",
-    "category": "AI Tools",
+    "featured": true,
+    "name": "Suno",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://suno.com/"
   },
   {
-    "name": "ElevenLabs",
-    "url": "https://elevenlabs.io/",
+    "category": "AI Tools",
     "description": "AI voice platform for realistic text-to-speech, voice cloning and dubbing used by creators and publishers worldwide.",
-    "category": "AI Tools",
+    "featured": true,
+    "name": "ElevenLabs",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://elevenlabs.io/"
   },
   {
-    "name": "NotebookLM",
-    "url": "https://notebooklm.google.com/",
+    "category": "AI Tools",
     "description": "Google's AI research assistant that answers questions from your uploaded documents, notes and sources with citations.",
-    "category": "AI Tools",
+    "featured": true,
+    "name": "NotebookLM",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://notebooklm.google.com/"
   },
   {
-    "name": "GitLab",
-    "url": "https://gitlab.com/",
+    "category": "Developer Tools",
     "description": "Complete DevOps platform for hosting code, CI/CD pipelines, issue tracking and collaborative software development.",
-    "category": "Developer Tools",
+    "featured": true,
+    "name": "GitLab",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://gitlab.com/"
   },
   {
-    "name": "Vercel",
-    "url": "https://vercel.com/",
+    "category": "Developer Tools",
     "description": "Cloud platform to deploy and host websites and web apps with instant global delivery for frontend developers.",
-    "category": "Developer Tools",
+    "featured": true,
+    "name": "Vercel",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://vercel.com/"
   },
   {
-    "name": "Netlify",
-    "url": "https://www.netlify.com/",
+    "category": "Developer Tools",
     "description": "Popular platform to build, deploy and host modern websites and web apps with serverless functions support.",
-    "category": "Developer Tools",
+    "featured": true,
+    "name": "Netlify",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.netlify.com/"
   },
   {
-    "name": "W3Schools",
-    "url": "https://www.w3schools.com/",
+    "category": "Developer Tools",
     "description": "The world's largest web developer learning site with tutorials, references and a try-it-yourself code editor.",
-    "category": "Developer Tools",
+    "featured": true,
+    "name": "W3Schools",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.w3schools.com/"
   },
   {
-    "name": "Programiz",
-    "url": "https://www.programiz.com/",
+    "category": "Developer Tools",
     "description": "Learn programming with tutorials and online compilers for Python, C, Java, JavaScript and many other languages.",
-    "category": "Developer Tools",
+    "featured": true,
+    "name": "Programiz",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.programiz.com/"
   },
   {
-    "name": "CodeBeautify",
-    "url": "https://codebeautify.org/",
+    "category": "Developer Tools",
     "description": "Collection of online code beautifiers, formatters, validators and converters for JSON, XML, HTML, SQL and more.",
-    "category": "Developer Tools",
+    "featured": true,
+    "name": "CodeBeautify",
     "pricing": "Free",
-    "featured": true
+    "url": "https://codebeautify.org/"
   },
   {
-    "name": "Base64 Encode",
-    "url": "https://www.base64encode.org/",
+    "category": "Developer Tools",
     "description": "Simple widely used tool to encode and decode Base64 strings and files quickly in the browser.",
-    "category": "Developer Tools",
+    "featured": true,
+    "name": "Base64 Encode",
     "pricing": "Free",
-    "featured": true
+    "url": "https://www.base64encode.org/"
   },
   {
-    "name": "UUID Generator",
-    "url": "https://www.uuidgenerator.net/",
+    "category": "Developer Tools",
     "description": "Generate random UUIDs and GUIDs online in bulk with version options for developers and testing.",
-    "category": "Developer Tools",
+    "featured": true,
+    "name": "UUID Generator",
     "pricing": "Free",
-    "featured": true
+    "url": "https://www.uuidgenerator.net/"
   },
   {
-    "name": "PhotoRoom",
-    "url": "https://www.photoroom.com/",
+    "category": "Image Tools",
     "description": "AI photo editor for product photos and portraits with background removal, templates and batch editing tools.",
-    "category": "Image Tools",
+    "featured": true,
+    "name": "PhotoRoom",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.photoroom.com/"
   },
   {
-    "name": "Imgur",
-    "url": "https://imgur.com/",
+    "category": "Image Tools",
     "description": "Massively popular image hosting and sharing community for memes, GIFs, screenshots and viral visual content.",
-    "category": "Image Tools",
+    "featured": true,
+    "name": "Imgur",
     "pricing": "Free",
-    "featured": true
+    "url": "https://imgur.com/"
   },
   {
-    "name": "Adobe Express",
-    "url": "https://www.adobe.com/express/",
+    "category": "Image Tools",
     "description": "Adobe's free design app for social posts, videos, flyers and logos with templates and AI features.",
-    "category": "Image Tools",
+    "featured": true,
+    "name": "Adobe Express",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.adobe.com/express/"
   },
   {
-    "name": "ImageCompressor.com",
-    "url": "https://imagecompressor.com/",
+    "category": "Image Tools",
     "description": "Free online image compressor (OptimZilla) to shrink JPEG, PNG and GIF files with quality control preview.",
-    "category": "Image Tools",
+    "featured": true,
+    "name": "ImageCompressor.com",
     "pricing": "Free",
-    "featured": true
+    "url": "https://imagecompressor.com/"
   },
   {
-    "name": "Clipchamp",
-    "url": "https://clipchamp.com/",
+    "category": "Video Tools",
     "description": "Microsoft's online video editor with templates, stock media, screen recording and easy social media exports.",
-    "category": "Video Tools",
+    "featured": true,
+    "name": "Clipchamp",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://clipchamp.com/"
   },
   {
-    "name": "FlexClip",
-    "url": "https://www.flexclip.com/",
+    "category": "Video Tools",
     "description": "Online video maker with templates, stock footage, text animations and AI tools for marketing and social videos.",
-    "category": "Video Tools",
+    "featured": true,
+    "name": "FlexClip",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.flexclip.com/"
   },
   {
-    "name": "InVideo",
-    "url": "https://invideo.io/",
+    "category": "Video Tools",
     "description": "AI-powered online video creator that turns ideas and scripts into publish-ready videos with stock media.",
-    "category": "Video Tools",
+    "featured": false,
+    "name": "InVideo",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://invideo.io/"
   },
   {
-    "name": "Loom",
-    "url": "https://www.loom.com/",
+    "category": "Video Tools",
     "description": "Video messaging platform to record your screen and camera and share instant async videos with teammates.",
-    "category": "Video Tools",
+    "featured": false,
+    "name": "Loom",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://www.loom.com/"
   },
   {
-    "name": "PDF2Go",
-    "url": "https://www.pdf2go.com/",
+    "category": "PDF Tools",
     "description": "Online PDF editor and converter to edit, compress, merge, split, convert and protect PDF files free.",
-    "category": "PDF Tools",
+    "featured": true,
+    "name": "PDF2Go",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.pdf2go.com/"
   },
   {
-    "name": "PDF Candy",
-    "url": "https://pdfcandy.com/",
+    "category": "PDF Tools",
     "description": "Free online PDF platform with 47 tools to convert, merge, split, compress, edit and unlock PDFs.",
-    "category": "PDF Tools",
+    "featured": false,
+    "name": "PDF Candy",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://pdfcandy.com/"
   },
   {
-    "name": "PDFescape",
-    "url": "https://www.pdfescape.com/",
+    "category": "PDF Tools",
     "description": "Free online PDF editor to fill forms, annotate, edit text and create fillable PDF documents easily.",
-    "category": "PDF Tools",
+    "featured": true,
+    "name": "PDFescape",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.pdfescape.com/"
   },
   {
-    "name": "AnyConv",
-    "url": "https://anyconv.com/",
+    "category": "File Converters",
     "description": "Free online file converter supporting hundreds of formats for documents, images, audio, video and archives.",
-    "category": "File Converters",
+    "featured": false,
+    "name": "AnyConv",
     "pricing": "Free",
-    "featured": false
+    "url": "https://anyconv.com/"
   },
   {
-    "name": "Aconvert",
-    "url": "https://www.aconvert.com/",
+    "category": "File Converters",
     "description": "Long-running free online converter for PDF, documents, images, video, audio, ebooks and archive files.",
-    "category": "File Converters",
+    "featured": true,
+    "name": "Aconvert",
     "pricing": "Free",
-    "featured": true
+    "url": "https://www.aconvert.com/"
   },
   {
-    "name": "Media.io",
-    "url": "https://www.media.io/",
+    "category": "File Converters",
     "description": "Wondershare's online media platform with video converter, compressor, editor and AI tools in the browser.",
-    "category": "File Converters",
+    "featured": false,
+    "name": "Media.io",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://www.media.io/"
   },
   {
-    "name": "Moz",
-    "url": "https://moz.com/",
+    "category": "SEO & Website Tools",
     "description": "Veteran SEO software and learning hub with keyword research, link analysis, rank tracking and domain authority.",
-    "category": "SEO & Website Tools",
+    "featured": true,
+    "name": "Moz",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://moz.com/"
   },
   {
-    "name": "BuiltWith",
-    "url": "https://builtwith.com/",
+    "category": "SEO & Website Tools",
     "description": "Look up the technology stack behind any website including CMS, analytics, hosting and marketing tools.",
-    "category": "SEO & Website Tools",
+    "featured": true,
+    "name": "BuiltWith",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://builtwith.com/"
   },
   {
-    "name": "Wappalyzer",
-    "url": "https://www.wappalyzer.com/",
+    "category": "SEO & Website Tools",
     "description": "Technology profiler that reveals what websites are built with including CMS, frameworks, analytics and ecommerce platforms.",
-    "category": "SEO & Website Tools",
+    "featured": true,
+    "name": "Wappalyzer",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://www.wappalyzer.com/"
   },
   {
-    "name": "Keyword Tool",
-    "url": "https://keywordtool.io/",
+    "category": "SEO & Website Tools",
     "description": "Generate hundreds of keyword ideas from Google, YouTube, Bing and Amazon autocomplete for SEO and content research.",
-    "category": "SEO & Website Tools",
+    "featured": false,
+    "name": "Keyword Tool",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://keywordtool.io/"
   },
   {
-    "name": "AnswerThePublic",
-    "url": "https://answerthepublic.com/",
+    "category": "SEO & Website Tools",
     "description": "Visualize real questions people ask on Google about any topic for content ideas and SEO research.",
-    "category": "SEO & Website Tools",
+    "featured": false,
+    "name": "AnswerThePublic",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://answerthepublic.com/"
   },
   {
-    "name": "Small SEO Tools",
-    "url": "https://smallseotools.com/",
+    "category": "SEO & Website Tools",
     "description": "Hugely popular free SEO toolbox with plagiarism checker, word counter, grammar checker and dozens more utilities.",
-    "category": "SEO & Website Tools",
+    "featured": false,
+    "name": "Small SEO Tools",
     "pricing": "Free",
-    "featured": false
+    "url": "https://smallseotools.com/"
   },
   {
-    "name": "Thesaurus.com",
-    "url": "https://www.thesaurus.com/",
+    "category": "Writing Tools",
     "description": "The world's largest online thesaurus for synonyms, antonyms and word definitions to improve your writing.",
-    "category": "Writing Tools",
+    "featured": true,
+    "name": "Thesaurus.com",
     "pricing": "Free",
-    "featured": true
+    "url": "https://www.thesaurus.com/"
   },
   {
-    "name": "Dictionary.com",
-    "url": "https://www.dictionary.com/",
+    "category": "Writing Tools",
     "description": "Leading online dictionary for word meanings, pronunciation, translations, word games and daily vocabulary learning.",
-    "category": "Writing Tools",
+    "featured": false,
+    "name": "Dictionary.com",
     "pricing": "Free",
-    "featured": false
+    "url": "https://www.dictionary.com/"
   },
   {
-    "name": "Who.is",
-    "url": "https://who.is/",
+    "category": "Network Tools",
     "description": "Check domain WHOIS records, availability, DNS information and website ownership details for any domain name.",
-    "category": "Network Tools",
+    "featured": true,
+    "name": "Who.is",
     "pricing": "Free",
-    "featured": true
+    "url": "https://who.is/"
   },
   {
-    "name": "MXToolbox",
-    "url": "https://mxtoolbox.com/",
+    "category": "Network Tools",
     "description": "Network diagnostic platform for DNS, MX, blacklist, SMTP and domain health checks used by IT professionals.",
-    "category": "Network Tools",
+    "featured": true,
+    "name": "MXToolbox",
     "pricing": "Freemium",
-    "featured": true
+    "url": "https://mxtoolbox.com/"
   },
   {
-    "name": "IPinfo",
-    "url": "https://ipinfo.io/",
+    "category": "Network Tools",
     "description": "IP address data platform to look up geolocation, ISP, ASN and company details for any IP address.",
-    "category": "Network Tools",
+    "featured": false,
+    "name": "IPinfo",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://ipinfo.io/"
   },
   {
-    "name": "TestMy.net",
-    "url": "https://testmy.net/",
+    "category": "Network Tools",
     "description": "Independent internet speed test measuring real download and upload performance without ISP-influenced results bias.",
-    "category": "Network Tools",
+    "featured": true,
+    "name": "TestMy.net",
     "pricing": "Free",
-    "featured": true
+    "url": "https://testmy.net/"
   },
   {
-    "name": "Symbolab",
-    "url": "https://www.symbolab.com/",
+    "category": "Calculator Tools",
     "description": "AI math solver that solves algebra, calculus and geometry problems with clear step-by-step explanations.",
-    "category": "Calculator Tools",
+    "featured": false,
+    "name": "Symbolab",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://www.symbolab.com/"
   },
   {
-    "name": "Mathway",
-    "url": "https://www.mathway.com/",
+    "category": "Calculator Tools",
     "description": "Popular math problem solver giving instant answers and steps for algebra, calculus, trigonometry and statistics problems.",
-    "category": "Calculator Tools",
+    "featured": false,
+    "name": "Mathway",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://www.mathway.com/"
   },
   {
-    "name": "timeanddate.com",
-    "url": "https://www.timeanddate.com/",
+    "category": "Calculator Tools",
     "description": "World clock, time zone converter, calendars, weather and date calculators used by millions every day.",
-    "category": "Calculator Tools",
+    "featured": false,
+    "name": "timeanddate.com",
     "pricing": "Free",
-    "featured": false
+    "url": "https://www.timeanddate.com/"
   },
   {
-    "name": "CalculatorSoup",
-    "url": "https://www.calculatorsoup.com/",
+    "category": "Calculator Tools",
     "description": "Large collection of free online calculators for math, finance, conversions, geometry, loans and everyday calculations.",
-    "category": "Calculator Tools",
+    "featured": false,
+    "name": "CalculatorSoup",
     "pricing": "Free",
-    "featured": false
+    "url": "https://www.calculatorsoup.com/"
   },
   {
-    "name": "Reverso",
-    "url": "https://www.reverso.net/",
+    "category": "Language Tools",
     "description": "Translation and dictionary platform with contextual examples, conjugation, grammar and spelling tools for many languages.",
-    "category": "Language Tools",
+    "featured": false,
+    "name": "Reverso",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://www.reverso.net/"
   },
   {
-    "name": "Linguee",
-    "url": "https://www.linguee.com/",
+    "category": "Language Tools",
     "description": "Bilingual dictionary and translation search engine showing real-world sentence examples from translated texts online.",
-    "category": "Language Tools",
+    "featured": false,
+    "name": "Linguee",
     "pricing": "Free",
-    "featured": false
+    "url": "https://www.linguee.com/"
   },
   {
-    "name": "Cambridge Dictionary",
-    "url": "https://dictionary.cambridge.org/",
+    "category": "Language Tools",
     "description": "Cambridge University's free online dictionary with definitions, pronunciations, translations and grammar guidance for English learners.",
-    "category": "Language Tools",
+    "featured": true,
+    "name": "Cambridge Dictionary",
     "pricing": "Free",
-    "featured": true
+    "url": "https://dictionary.cambridge.org/"
   },
   {
-    "name": "Coolors",
-    "url": "https://coolors.co/",
+    "category": "Design Tools",
     "description": "Super popular color palette generator to create, explore and save perfect color schemes for design projects.",
-    "category": "Design Tools",
+    "featured": false,
+    "name": "Coolors",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://coolors.co/"
   },
   {
-    "name": "Hugging Face",
-    "url": "https://huggingface.co/",
+    "category": "AI Tools",
     "description": "The leading platform to discover, share and run open-source AI models, datasets and machine learning demos.",
-    "category": "AI Tools",
+    "featured": false,
+    "name": "Hugging Face",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://huggingface.co/"
   },
   {
-    "name": "Character AI",
-    "url": "https://character.ai/",
+    "category": "AI Tools",
     "description": "Chat with AI characters for stories, learning, brainstorming and entertainment, used by hundreds of millions of visitors.",
-    "category": "AI Tools",
+    "featured": false,
+    "name": "Character AI",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://character.ai/"
   },
   {
-    "name": "Gamma",
-    "url": "https://gamma.app/",
+    "category": "AI Tools",
     "description": "AI tool to create presentations, documents and websites in minutes from a simple text prompt.",
-    "category": "AI Tools",
+    "featured": false,
+    "name": "Gamma",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://gamma.app/"
   },
   {
-    "name": "Ideogram",
-    "url": "https://ideogram.ai/",
+    "category": "AI Tools",
     "description": "AI image generator especially strong at rendering accurate text inside posters, logos and social media graphics.",
-    "category": "AI Tools",
+    "featured": false,
+    "name": "Ideogram",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://ideogram.ai/"
   },
   {
-    "name": "StackBlitz",
-    "url": "https://stackblitz.com/",
+    "category": "Developer Tools",
     "description": "Instant full-stack web development environment in the browser to build and deploy apps without local setup.",
-    "category": "Developer Tools",
+    "featured": false,
+    "name": "StackBlitz",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://stackblitz.com/"
   },
   {
-    "name": "CodeSandbox",
-    "url": "https://codesandbox.io/",
+    "category": "Developer Tools",
     "description": "Online development environment to build, share and collaborate on web applications directly from your browser.",
-    "category": "Developer Tools",
+    "featured": false,
+    "name": "CodeSandbox",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://codesandbox.io/"
   },
   {
-    "name": "Can I Use",
-    "url": "https://caniuse.com/",
+    "category": "Developer Tools",
     "description": "Check browser support tables for HTML, CSS and JavaScript features across desktop and mobile browsers.",
-    "category": "Developer Tools",
+    "featured": false,
+    "name": "Can I Use",
     "pricing": "Free",
-    "featured": false
+    "url": "https://caniuse.com/"
   },
   {
-    "name": "Swagger",
-    "url": "https://swagger.io/",
+    "category": "Developer Tools",
     "description": "Standard tools to design, document and test APIs using the OpenAPI specification, used by development teams worldwide.",
-    "category": "Developer Tools",
+    "featured": false,
+    "name": "Swagger",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://swagger.io/"
   },
   {
-    "name": "Excalidraw",
-    "url": "https://excalidraw.com/",
+    "category": "Design Tools",
     "description": "Virtual whiteboard for sketching hand-drawn style diagrams, wireframes and flowcharts with real-time collaboration.",
-    "category": "Design Tools",
+    "featured": false,
+    "name": "Excalidraw",
     "pricing": "Free",
-    "featured": false
+    "url": "https://excalidraw.com/"
   },
   {
-    "name": "Font Awesome",
-    "url": "https://fontawesome.com/",
+    "category": "Design Tools",
     "description": "The most popular icon library and toolkit used by millions of designers and developers on websites.",
-    "category": "Design Tools",
+    "featured": false,
+    "name": "Font Awesome",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://fontawesome.com/"
   },
   {
-    "name": "VistaCreate",
-    "url": "https://create.vista.com/",
+    "category": "Design Tools",
     "description": "Online graphic design platform with templates for social media, marketing materials, logos and video content.",
-    "category": "Design Tools",
+    "featured": false,
+    "name": "VistaCreate",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://create.vista.com/"
   },
   {
-    "name": "Pixelcut",
-    "url": "https://www.pixelcut.ai/",
+    "category": "Image Tools",
     "description": "AI photo editor for product photography with background remover, upscaler and design templates for sellers.",
-    "category": "Image Tools",
+    "featured": false,
+    "name": "Pixelcut",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://www.pixelcut.ai/"
   },
   {
-    "name": "Let's Enhance",
-    "url": "https://letsenhance.io/",
+    "category": "Image Tools",
     "description": "AI image upscaler and enhancer that increases photo resolution and quality without losing details.",
-    "category": "Image Tools",
+    "featured": false,
+    "name": "Let's Enhance",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://letsenhance.io/"
   },
   {
-    "name": "ResizeImage.dev",
-    "url": "https://resizeimage.dev/",
-    "description": "Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads.",
-    "category": "Image Tools",
-    "pricing": "Free",
-    "featured": false
-  },
-  {
-    "name": "Descript",
-    "url": "https://www.descript.com/",
+    "category": "Video Tools",
     "description": "Audio and video editor that works like a document, with transcription, screen recording and AI voice tools.",
-    "category": "Video Tools",
+    "featured": false,
+    "name": "Descript",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://www.descript.com/"
   },
   {
-    "name": "Riverside",
-    "url": "https://riverside.fm/",
+    "category": "Video Tools",
     "description": "Online studio to record high-quality podcasts and video interviews remotely with separate local tracks.",
-    "category": "Video Tools",
+    "featured": false,
+    "name": "Riverside",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://riverside.fm/"
   },
   {
-    "name": "Animoto",
-    "url": "https://animoto.com/",
+    "category": "Video Tools",
     "description": "Drag-and-drop online video maker to create marketing and social videos from photos, clips and templates.",
-    "category": "Video Tools",
+    "featured": false,
+    "name": "Animoto",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://animoto.com/"
   },
   {
-    "name": "Hipdf",
-    "url": "https://www.hipdf.com/",
-    "description": "All-in-one online PDF tool to convert, merge, split, compress, edit and sign PDF files free.",
     "category": "PDF Tools",
+    "description": "All-in-one online PDF tool to convert, merge, split, compress, edit and sign PDF files free.",
+    "featured": false,
+    "name": "Hipdf",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://www.hipdf.com/"
   },
   {
-    "name": "OnlineConvertFree",
-    "url": "https://onlineconvertfree.com/",
+    "category": "File Converters",
     "description": "Free online converter for documents, images, audio, video and ebooks without installing any software.",
-    "category": "File Converters",
+    "featured": false,
+    "name": "OnlineConvertFree",
     "pricing": "Free",
-    "featured": false
+    "url": "https://onlineconvertfree.com/"
   },
   {
-    "name": "Aspose Apps",
-    "url": "https://products.aspose.app/",
+    "category": "File Converters",
     "description": "Large suite of free online apps to convert, view, edit and process documents, images and other files.",
-    "category": "File Converters",
+    "featured": false,
+    "name": "Aspose Apps",
     "pricing": "Free",
-    "featured": false
+    "url": "https://products.aspose.app/"
   },
   {
-    "name": "SEOptimer",
-    "url": "https://www.seoptimer.com/",
+    "category": "SEO & Website Tools",
     "description": "Free website SEO audit tool that checks on-page SEO, performance, usability and social signals with recommendations.",
-    "category": "SEO & Website Tools",
+    "featured": false,
+    "name": "SEOptimer",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://www.seoptimer.com/"
   },
   {
-    "name": "Sitechecker",
-    "url": "https://sitechecker.pro/",
+    "category": "SEO & Website Tools",
     "description": "Website SEO checker and monitoring platform with site audits, rank tracking and backlink analysis tools.",
-    "category": "SEO & Website Tools",
+    "featured": false,
+    "name": "Sitechecker",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://sitechecker.pro/"
   },
   {
-    "name": "Wordtune",
-    "url": "https://www.wordtune.com/",
+    "category": "Writing Tools",
     "description": "AI writing companion that rewrites, rephrases and improves your sentences while keeping your original meaning.",
-    "category": "Writing Tools",
+    "featured": false,
+    "name": "Wordtune",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://www.wordtune.com/"
   },
   {
-    "name": "TextFixer",
-    "url": "https://www.textfixer.com/",
+    "category": "Writing Tools",
     "description": "Collection of free online text tools including word counter, text generators, HTML tools and converters.",
-    "category": "Writing Tools",
+    "featured": false,
+    "name": "TextFixer",
     "pricing": "Free",
-    "featured": false
+    "url": "https://www.textfixer.com/"
   },
   {
-    "name": "Pingdom Tools",
-    "url": "https://tools.pingdom.com/",
-    "description": "Website speed test tool that analyzes page load performance from multiple locations with detailed waterfall results.",
     "category": "Network Tools",
+    "description": "Website speed test tool that analyzes page load performance from multiple locations with detailed waterfall results.",
+    "featured": false,
+    "name": "Pingdom Tools",
     "pricing": "Freemium",
-    "featured": false
+    "url": "https://tools.pingdom.com/"
   },
   {
-    "name": "Inch Calculator",
-    "url": "https://www.inchcalculator.com/",
+    "category": "Calculator Tools",
     "description": "Free calculators and converters for construction, measurement, fractions, geometry and everyday math problems.",
-    "category": "Calculator Tools",
+    "featured": false,
+    "name": "Inch Calculator",
     "pricing": "Free",
-    "featured": false
+    "url": "https://www.inchcalculator.com/"
   },
   {
-    "name": "Metric Conversions",
-    "url": "https://www.metric-conversions.org/",
-    "description": "Convert between metric and imperial units for length, weight, temperature, volume, area and many more measurements.",
     "category": "Calculator Tools",
+    "description": "Convert between metric and imperial units for length, weight, temperature, volume, area and many more measurements.",
+    "featured": false,
+    "name": "Metric Conversions",
     "pricing": "Free",
-    "featured": false
+    "url": "https://www.metric-conversions.org/"
   }
 ]
