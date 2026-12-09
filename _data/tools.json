@@ -121,6 +121,14 @@
   },
   {
     "category": "Developer Tools",
+    "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
+    "featured": true,
+    "name": "BestJSON",
+    "pricing": "Free",
+    "url": "https://bestjson.com/"
+  },
+  {
+    "category": "Developer Tools",
     "description": "Long-running online JSON validator and formatter for checking JSON syntax errors.",
     "featured": false,
     "name": "JSONLint",
@@ -230,6 +238,14 @@
     "name": "Claude",
     "pricing": "Freemium",
     "url": "https://claude.ai/"
+  },
+  {
+    "category": "AI Tools",
+    "description": "Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall.",
+    "featured": true,
+    "name": "AIHuntList",
+    "pricing": "Free",
+    "url": "https://aihuntlist.com/"
   },
   {
     "category": "AI Tools",
@@ -1080,14 +1096,6 @@
     "url": "https://swagger.io/"
   },
   {
-    "category": "Developer Tools",
-    "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
-    "featured": false,
-    "name": "BestJSON",
-    "pricing": "Free",
-    "url": "https://bestjson.com/"
-  },
-  {
     "category": "Design Tools",
     "description": "Virtual whiteboard for sketching hand-drawn style diagrams, wireframes and flowcharts with real-time collaboration.",
     "featured": false,
@@ -1310,13 +1318,5 @@
     "name": "Adobe Color",
     "pricing": "Free",
     "url": "https://color.adobe.com/"
-  },
-  {
-    "category": "AI Tools",
-    "description": "Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall.",
-    "featured": false,
-    "name": "AIHuntList",
-    "pricing": "Free",
-    "url": "https://aihuntlist.com/"
   }
 ]
