@@ -1310,5 +1310,13 @@
     "name": "Adobe Color",
     "pricing": "Free",
     "url": "https://color.adobe.com/"
+  },
+  {
+    "category": "AI Tools",
+    "description": "Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall.",
+    "featured": false,
+    "name": "AIHuntList",
+    "pricing": "Free",
+    "url": "https://aihuntlist.com/"
   }
 ]
