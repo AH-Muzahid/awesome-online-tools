@@ -112,6 +112,14 @@
     "url": "https://sufyanstore.online/tool-unclaimed-money-finder"
   },
   {
+    "category": "Finance Tools",
+    "description": "Scan bank or credit card CSV statements locally in your browser to find recurring subscriptions and silent price hikes without uploading data.",
+    "featured": false,
+    "name": "Sub-Bleed Killer",
+    "pricing": "Freemium",
+    "url": "https://zerobox.fastmesh.dev/app/sub-bleed-killer"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, beautify and validate JSON data online, free and private in your browser.",
     "featured": true,
