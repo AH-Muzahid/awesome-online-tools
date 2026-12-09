@@ -91,6 +91,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [CodeSandbox](https://codesandbox.io/) — Online development environment to build, share and collaborate on web applications directly from your browser. _Freemium_
 - [Can I Use](https://caniuse.com/) — Check browser support tables for HTML, CSS and JavaScript features across desktop and mobile browsers. _Free_
 - [Swagger](https://swagger.io/) — Standard tools to design, document and test APIs using the OpenAPI specification, used by development teams worldwide. _Freemium_
+- [BestJSON](https://bestjson.com/) — Format, validate, repair and compare JSON locally in your browser without an account or uploading your input. _Free_
 
 ### PDF Tools
 
