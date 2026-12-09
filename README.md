@@ -71,6 +71,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 ### Developer Tools
 
 - [UtilzyHub JSON Formatter & Validator](https://utilzyhub.com/developer-tools/json-formatter-validator/) ⭐ — Format, beautify and validate JSON data online, free and private in your browser. _Free_
+- [BestJSON](https://bestjson.com/) ⭐ — Format, validate, repair and compare JSON locally in your browser without an account or uploading your input. _Free_
 - [JSONLint](https://jsonlint.com/) — Long-running online JSON validator and formatter for checking JSON syntax errors. _Free_
 - [Postman](https://www.postman.com/) — The most widely used API platform for building, testing, debugging and documenting APIs collaboratively. _Freemium_
 - [Replit](https://replit.com/) — Browser-based coding platform to write, run and deploy code in dozens of languages with AI assistance. _Freemium_
@@ -91,7 +92,6 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [CodeSandbox](https://codesandbox.io/) — Online development environment to build, share and collaborate on web applications directly from your browser. _Freemium_
 - [Can I Use](https://caniuse.com/) — Check browser support tables for HTML, CSS and JavaScript features across desktop and mobile browsers. _Free_
 - [Swagger](https://swagger.io/) — Standard tools to design, document and test APIs using the OpenAPI specification, used by development teams worldwide. _Freemium_
-- [BestJSON](https://bestjson.com/) — Format, validate, repair and compare JSON locally in your browser without an account or uploading your input. _Free_
 
 ### PDF Tools
 
@@ -163,11 +163,11 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 
 ### AI Tools
 
+- [AIHuntList](https://aihuntlist.com/) ⭐ — Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall. _Free_
 - [Perplexity AI](https://www.perplexity.ai/) — AI answer engine that searches the web live and answers questions with cited sources and links. _Freemium_
 - [NotebookLM](https://notebooklm.google.com/) — Google's AI research assistant that answers questions from your uploaded documents, notes and sources with citations. _Freemium_
 - [Hugging Face](https://huggingface.co/) — The leading platform to discover, share and run open-source AI models, datasets and machine learning demos. _Freemium_
 - [Gamma](https://gamma.app/) — AI tool to create presentations, documents and websites in minutes from a simple text prompt. _Freemium_
-- [AIHuntList](https://aihuntlist.com/) — Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall. _Free_
 
 ### AI Media Tools
 
