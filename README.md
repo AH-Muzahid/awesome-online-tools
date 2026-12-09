@@ -167,6 +167,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [NotebookLM](https://notebooklm.google.com/) — Google's AI research assistant that answers questions from your uploaded documents, notes and sources with citations. _Freemium_
 - [Hugging Face](https://huggingface.co/) — The leading platform to discover, share and run open-source AI models, datasets and machine learning demos. _Freemium_
 - [Gamma](https://gamma.app/) — AI tool to create presentations, documents and websites in minutes from a simple text prompt. _Freemium_
+- [AIHuntList](https://aihuntlist.com/) — Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall. _Free_
 
 ### AI Media Tools
 
