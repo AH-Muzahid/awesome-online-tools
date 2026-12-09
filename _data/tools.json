@@ -105,19 +105,19 @@
   },
   {
     "category": "Finance Tools",
+    "description": "Scan bank or credit card CSV statements locally in your browser to find recurring subscriptions and silent price hikes without uploading data.",
+    "featured": true,
+    "name": "Sub-Bleed Killer",
+    "pricing": "Freemium",
+    "url": "https://zerobox.fastmesh.dev/app/sub-bleed-killer"
+  },
+  {
+    "category": "Finance Tools",
     "description": "Search official unclaimed money databases in all 50 states plus DC from one page, with direct links to each state's claim portal.",
     "featured": true,
     "name": "System Cracker Unclaimed Money Finder",
     "pricing": "Free",
     "url": "https://sufyanstore.online/tool-unclaimed-money-finder"
-  },
-  {
-    "category": "Finance Tools",
-    "description": "Scan bank or credit card CSV statements locally in your browser to find recurring subscriptions and silent price hikes without uploading data.",
-    "featured": false,
-    "name": "Sub-Bleed Killer",
-    "pricing": "Freemium",
-    "url": "https://zerobox.fastmesh.dev/app/sub-bleed-killer"
   },
   {
     "category": "Developer Tools",
