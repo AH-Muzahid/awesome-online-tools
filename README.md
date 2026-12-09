@@ -150,6 +150,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [CalculatorSoup](https://www.calculatorsoup.com/) — Large collection of free online calculators for math, finance, conversions, geometry, loans and everyday calculations. _Free_
 - [Inch Calculator](https://www.inchcalculator.com/) — Free calculators and converters for construction, measurement, fractions, geometry and everyday math problems. _Free_
 - [Metric Conversions](https://www.metric-conversions.org/) — Convert between metric and imperial units for length, weight, temperature, volume, area and many more measurements. _Free_
+- [LoadCairn Calculators](https://www.loadcairn.com/calculators) — 100 free data center calculators for PUE, UPS sizing, cooling and fiber loss, each showing the formula used, with no signup required. _Free_
 
 ### AI Chatbots
 
