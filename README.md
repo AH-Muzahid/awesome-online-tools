@@ -18,6 +18,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 ### Network Tools
 
 - [UtilzyHub Internet Speed Test](https://utilzyhub.com/network-tools/internet-speed-test/) ⭐ — Free internet speed test for download, upload, ping and jitter. No signup, runs in your browser. _Free_
+- [Device Tool Shed Webcam Test](https://devicetoolshed.com/webcam-test/) ⭐ — Preview your webcam in your browser and verify that the camera works before joining a video call. _Free_
 - [Speedtest by Ookla](https://www.speedtest.net/) — Well-known internet speed test with a large global server network and saved result history. _Free_
 - [Fast.com](https://fast.com/) — Simple one-click speed test from Netflix that starts measuring as soon as the page opens. _Free_
 - [Cloudflare Speed Test](https://speed.cloudflare.com/) — Detailed speed and latency diagnostics including download, upload, ping and jitter breakdowns. _Free_
@@ -46,6 +47,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 ### Image Tools
 
 - [UtilzyHub Image to WebP Converter](https://utilzyhub.com/image-tools/image-to-webp-converter/) ⭐ — Convert images to WebP format in your browser for smaller, faster-loading website images. _Free_
+- [Photo Tool Shed Image Compressor](https://phototoolshed.com/image-compressor/) ⭐ — Compress JPG, PNG and WebP photos locally in your browser and compare the original and compressed file sizes. _Free_
 - [ResizeImage.dev](https://resizeimage.dev/) ⭐ — Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads. _Free_
 - [TinyPNG](https://tinypng.com/) — Popular online image compressor for PNG, JPG and WebP files using smart lossy compression. _Freemium_
 - [Squoosh](https://squoosh.app/) — Image compression and conversion tool from Google that runs entirely in your browser. _Free_
@@ -66,6 +68,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 ### Finance Tools
 
 - [UtilzyHub GST Calculator](https://utilzyhub.com/finance-tools/gst-calculator/) ⭐ — Calculate GST in India with automatic CGST, SGST and IGST split for any amount and rate. _Free_
+- [Seller Tool Shed Selling Price Calculator](https://sellertoolshed.com/selling-price-calculator/) ⭐ — Work out a selling price that covers costs and marketplace fees and reaches a target margin. _Free_
 - [Sub-Bleed Killer](https://zerobox.fastmesh.dev/app/sub-bleed-killer) ⭐ — Scan bank or credit card CSV statements locally in your browser to find recurring subscriptions and silent price hikes without uploading data. _Freemium_
 - [System Cracker Unclaimed Money Finder](https://sufyanstore.online/tool-unclaimed-money-finder) ⭐ — Search official unclaimed money databases in all 50 states plus DC from one page, with direct links to each state's claim portal. _Free_
 
@@ -213,6 +216,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 
 ### Writing Tools
 
+- [Text Tool Shed](https://texttoolshed.com/) ⭐ — Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account. _Free_
 - [Fight Your Denial Appeal Letter Builder](https://fightyourdenial.com/letter-builder) ⭐ — Build a personalized insurance claim denial appeal letter in minutes, with your details, denial reason and a ready-to-send format. _Free_
 - [Grammarly](https://www.grammarly.com/) — Widely used AI writing assistant that checks grammar, spelling, tone and clarity across apps and websites. _Freemium_
 - [QuillBot](https://quillbot.com/) — AI paraphrasing and writing platform with grammar checker, summarizer, plagiarism checker and citation generator tools. _Freemium_
