@@ -217,6 +217,14 @@
   },
   {
     "category": "Calculator Tools",
+    "description": "Free calculator for Dutch Bros drinks: calories, sugar, caffeine, protein, carbs and fat for 305 drinks in every size.",
+    "featured": true,
+    "name": "Dutch Bros Calorie Calculator",
+    "pricing": "Free",
+    "url": "https://dutchbroscaloriecalculators.com/"
+  },
+  {
+    "category": "Calculator Tools",
     "description": "100 free data center calculators for PUE, UPS sizing, cooling and fiber loss, each showing the formula used, with no signup required.",
     "featured": true,
     "name": "LoadCairn Calculators",
