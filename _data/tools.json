@@ -217,6 +217,14 @@
   },
   {
     "category": "Calculator Tools",
+    "description": "100 free data center calculators for PUE, UPS sizing, cooling and fiber loss, each showing the formula used, with no signup required.",
+    "featured": true,
+    "name": "LoadCairn Calculators",
+    "pricing": "Freemium",
+    "url": "https://www.loadcairn.com/calculators"
+  },
+  {
+    "category": "Calculator Tools",
     "description": "Large collection of free online calculators for finance, math, health, unit conversions and everyday calculations.",
     "featured": false,
     "name": "Calculator.net",
@@ -1246,14 +1254,6 @@
     "name": "Metric Conversions",
     "pricing": "Free",
     "url": "https://www.metric-conversions.org/"
-  },
-  {
-      "category": "Calculator Tools",
-    "description": "100 free data center calculators for PUE, UPS sizing, cooling and fiber loss, each showing the formula used, with no signup required.",
-    "featured": false,
-    "name": "LoadCairn Calculators",
-    "pricing": "Free",
-    "url": "https://www.loadcairn.com/calculators"
   },
   {
     "category": "Social Media Tools",
