@@ -66,8 +66,8 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 ### Finance Tools
 
 - [UtilzyHub GST Calculator](https://utilzyhub.com/finance-tools/gst-calculator/) ⭐ — Calculate GST in India with automatic CGST, SGST and IGST split for any amount and rate. _Free_
+- [Sub-Bleed Killer](https://zerobox.fastmesh.dev/app/sub-bleed-killer) ⭐ — Scan bank or credit card CSV statements locally in your browser to find recurring subscriptions and silent price hikes without uploading data. _Freemium_
 - [System Cracker Unclaimed Money Finder](https://sufyanstore.online/tool-unclaimed-money-finder) ⭐ — Search official unclaimed money databases in all 50 states plus DC from one page, with direct links to each state's claim portal. _Free_
-- [Sub-Bleed Killer](https://zerobox.fastmesh.dev/app/sub-bleed-killer) — Scan bank or credit card CSV statements locally in your browser to find recurring subscriptions and silent price hikes without uploading data. _Freemium_
 
 ### Developer Tools
 
