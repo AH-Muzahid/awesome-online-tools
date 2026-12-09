@@ -1245,7 +1245,16 @@
     "featured": false,
     "name": "Metric Conversions",
     "pricing": "Free",
-    "url": "https://www.metric-conversions.org/"
+    "url": "https://www.metric-conversions.org"
+  
+  },
+  {
+      "category": "Calculator Tools",
+    "description": "100 free data center calculators for PUE, UPS sizing, cooling and fiber loss, each showing the formula used, with no signup required.",
+    "featured": false,
+    "name": "LoadCairn Calculators",
+    "pricing": "Free",
+    "url": "https://www.loadcairn.com/calculators"
   },
   {
     "category": "Social Media Tools",
