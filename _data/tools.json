@@ -9,6 +9,14 @@
   },
   {
     "category": "Network Tools",
+    "description": "Preview your webcam in your browser and verify that the camera works before joining a video call.",
+    "featured": true,
+    "name": "Device Tool Shed Webcam Test",
+    "pricing": "Free",
+    "url": "https://devicetoolshed.com/webcam-test/"
+  },
+  {
+    "category": "Network Tools",
     "description": "Well-known internet speed test with a large global server network and saved result history.",
     "featured": false,
     "name": "Speedtest by Ookla",
@@ -73,6 +81,14 @@
   },
   {
     "category": "Image Tools",
+    "description": "Compress JPG, PNG and WebP photos locally in your browser and compare the original and compressed file sizes.",
+    "featured": true,
+    "name": "Photo Tool Shed Image Compressor",
+    "pricing": "Free",
+    "url": "https://phototoolshed.com/image-compressor/"
+  },
+  {
+    "category": "Image Tools",
     "description": "Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads.",
     "featured": true,
     "name": "ResizeImage.dev",
@@ -102,6 +118,14 @@
     "name": "UtilzyHub GST Calculator",
     "pricing": "Free",
     "url": "https://utilzyhub.com/finance-tools/gst-calculator/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
+    "featured": true,
+    "name": "Seller Tool Shed Selling Price Calculator",
+    "pricing": "Free",
+    "url": "https://sellertoolshed.com/selling-price-calculator/"
   },
   {
     "category": "Finance Tools",
@@ -510,6 +534,14 @@
     "name": "Ubersuggest",
     "pricing": "Freemium",
     "url": "https://neilpatel.com/ubersuggest/"
+  },
+  {
+    "category": "Writing Tools",
+    "description": "Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account.",
+    "featured": true,
+    "name": "Text Tool Shed",
+    "pricing": "Free",
+    "url": "https://texttoolshed.com/"
   },
   {
     "category": "Writing Tools",
