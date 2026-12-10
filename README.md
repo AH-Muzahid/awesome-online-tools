@@ -233,6 +233,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [Duolingo](https://www.duolingo.com/) — The world's most popular language learning platform with free gamified lessons for dozens of languages. _Freemium_
 - [Khan Academy](https://www.khanacademy.org/) — Free learning platform with courses, lessons and practice exercises in math, science, computing, humanities and more for all ages. _Free_
 - [Quizlet](https://quizlet.com/) — Study platform with flashcards, practice tests and learning games created by students and teachers for almost any subject. _Freemium_
+- [CosmoRandom](https://cosmorandom.space/) — Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required. _Free_
 
 ### Color Tools
 
