@@ -80,6 +80,14 @@
     "url": "https://utilzyhub.com/image-tools/image-to-webp-converter/"
   },
   {
+    "name": "Tesla Wrap Gallery",
+    "url": "https://teslawrap.io/design",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Free gallery and designer for Tesla Paint Shop wraps, with 6,000+ designs for Model 3, Model Y and Cybertruck, browser preview and model-matched PNG export.",
+    "featured": true
+  },
+  {
     "category": "Image Tools",
     "description": "Compress JPG, PNG and WebP photos locally in your browser and compare the original and compressed file sizes.",
     "featured": true,
@@ -238,6 +246,14 @@
     "name": "DeepL Translator",
     "pricing": "Freemium",
     "url": "https://www.deepl.com/"
+  },
+  {
+    "name": "ToolsByMeh",
+    "url": "https://toolsbymeh.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Ten free browser calculators for budget planning, mortgage, BMI, age, percentage, unit conversion, averages, income tax, logarithms and photo math. No sign-ups.",
+    "featured": true
   },
   {
     "category": "Calculator Tools",
@@ -638,6 +654,14 @@
     "name": "WolframAlpha",
     "pricing": "Freemium",
     "url": "https://www.wolframalpha.com/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
+    "featured": true,
+    "name": "CosmoRandom",
+    "pricing": "Free",
+    "url": "https://cosmorandom.space/"
   },
   {
     "category": "Education Tools",
@@ -1358,14 +1382,6 @@
     "name": "Quizlet",
     "pricing": "Freemium",
     "url": "https://quizlet.com/"
-  },
-  {
-    "category": "Education Tools",
-    "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
-    "featured": false,
-    "name": "CosmoRandom",
-    "pricing": "Free",
-    "url": "https://cosmorandom.space/"
   },
   {
     "category": "Color Tools",
