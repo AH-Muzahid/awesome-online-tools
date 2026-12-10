@@ -1360,6 +1360,14 @@
     "url": "https://quizlet.com/"
   },
   {
+    "category": "Education Tools",
+    "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
+    "featured": false,
+    "name": "CosmoRandom",
+    "pricing": "Free",
+    "url": "https://cosmorandom.space/"
+  },
+  {
     "category": "Color Tools",
     "description": "Color scheme designer to create harmonious color palettes using color theory rules, with live previews and export options.",
     "featured": false,
