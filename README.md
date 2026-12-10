@@ -47,6 +47,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 ### Image Tools
 
 - [UtilzyHub Image to WebP Converter](https://utilzyhub.com/image-tools/image-to-webp-converter/) ⭐ — Convert images to WebP format in your browser for smaller, faster-loading website images. _Free_
+- [Tesla Wrap Gallery](https://teslawrap.io/design) ⭐ — Free gallery and designer for Tesla Paint Shop wraps, with 6,000+ designs for Model 3, Model Y and Cybertruck, browser preview and model-matched PNG export. _Free_
 - [Photo Tool Shed Image Compressor](https://phototoolshed.com/image-compressor/) ⭐ — Compress JPG, PNG and WebP photos locally in your browser and compare the original and compressed file sizes. _Free_
 - [ResizeImage.dev](https://resizeimage.dev/) ⭐ — Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads. _Free_
 - [TinyPNG](https://tinypng.com/) — Popular online image compressor for PNG, JPG and WebP files using smart lossy compression. _Freemium_
@@ -141,6 +142,8 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 
 ### Calculator Tools
 
+- [ToolsByMeh](https://toolsbymeh.com/) ⭐ — Ten free browser calculators for budget planning, mortgage, BMI, age, percentage, unit conversion, averages, income tax, logarithms and photo math. No sign-ups. _Free_
+
 - [Dutch Bros Calorie Calculator](https://dutchbroscaloriecalculators.com/) ⭐ — Free calculator for Dutch Bros drinks: calories, sugar, caffeine, protein, carbs and fat for 305 drinks in every size. _Free_
 - [LoadCairn Calculators](https://www.loadcairn.com/calculators) ⭐ — 100 free data center calculators for PUE, UPS sizing, cooling and fiber loss, each showing the formula used, with no signup required. _Freemium_
 - [Calculator.net](https://www.calculator.net/) — Large collection of free online calculators for finance, math, health, unit conversions and everyday calculations. _Free_
@@ -229,11 +232,12 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 
 ### Education Tools
 
+- [CosmoRandom](https://cosmorandom.space/) ⭐ — Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required. _Free_
+
 - [Desmos](https://www.desmos.com/) — Beautiful free graphing calculator used by millions of students and teachers to plot functions and explore math. _Free_
 - [Duolingo](https://www.duolingo.com/) — The world's most popular language learning platform with free gamified lessons for dozens of languages. _Freemium_
 - [Khan Academy](https://www.khanacademy.org/) — Free learning platform with courses, lessons and practice exercises in math, science, computing, humanities and more for all ages. _Free_
 - [Quizlet](https://quizlet.com/) — Study platform with flashcards, practice tests and learning games created by students and teachers for almost any subject. _Freemium_
-- [CosmoRandom](https://cosmorandom.space/) — Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required. _Free_
 
 ### Color Tools
 
