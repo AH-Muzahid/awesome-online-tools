@@ -153,8 +153,8 @@
   },
   {
     "category": "Finance Tools",
-    "description": "Free fee and profit calculators for Etsy, Shopify, TikTok Shop and print on demand sellers, with no sign-up needed.",
-    "featured": true,
+    "description": "Free fee and profit calculators for Etsy, Shopify, TikTok Shop and print on demand sellers. Runs instantly in your browser, no sign-up needed.",
+    "featured": false,
     "name": "CalcDial",
     "pricing": "Free",
     "url": "https://calcdial.com/"
